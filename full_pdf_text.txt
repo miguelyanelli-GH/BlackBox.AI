@@ -1,0 +1,944 @@
+
+Autoridades
+Gobernador
+Axel Kicillof
+Director General de Cultura y Educación
+Alberto Sileoni
+Jefe de Gabinete
+Pablo Urquiza
+Subsecretaria de Educación
+Claudia Bracchi
+Directora Provincial de Educación Inicial
+Patricia Redondo
+Consejo General de Cultura y Educación
+Vicepresidente 1° Silvio MaffeoVicepresidente 2° Néstor CarasaDiego Di SalvoMariana Galarza
+Renato Lobos
+Diego MartínezNatalia QuintanaGraciela SalvadorGraciela VenecianoMarcelo Zarlenga
+Este Diseño Curricular fue aprobado en sesión 19 del Consejo General de Cultura y Educación realizada 
+el 21 de diciembre de 2022.
+Equipo de trabajo 
+Coordinación general
+Claudia Bracchi
+Coordinación curricular Subsecretaría de Educación
+Marina Paulozzo y María José Draghi
+Responsabilidad institucional y pedagógica
+Patricia Redondo – Directora Provincial de Educación Inicial
+Ana Malajovich – Directora de Gestión Curricular de la Dirección Provincial de Educación Inicial
+Elisa Castro – Subdirectora de Gestión Institucional de la Dirección Provincial de Educación Inicial
+Marcela Haydeé Cabadas – Directora de Educación de Gestión Privada
+Equipo de la Subsecretaría de EducaciónEquipo curricularCiencias Sociales: Gabriel Ávarez, Oscar Edelstein, Aníbal Loguzzo y Adrián MeloCiencias Naturales: Alejandra De Fago y Gustavo BenderPrácticas del lenguaje / Literatura: Juliana RicardoMatemática: Silvia Rodríguez
+Equipo de consulta de la propuesta
+Inés Gabbai y Gabriel Bruno
+Equipo de Contenidos Educativos
+Coordinación: María José Bonavita. Edición y corrección: Matías Causa y Juliana Ricardo
+Dirección Provincial de Comunicación
+Carla Tous y equipo de la Dirección Provincial de Comunicación
+Diseño editorial 
+Celeste Mazzariol y Florencia Stáffora
+Equipo de especialistas curriculares
+La educación inicial de la provincia de Buenos Aires: una apuesta al porvenir. Patricia Redondo
+Interculturalidad: una perspectiva hacia la construcción de lo común en lo plural.  María Elena Martínez 
+y Sofía ThistedLa Educación Sexual Integral: entre la transversalidad y la integralidad. Marcela Bilinkis, Elisa Castro 
+y Santiago ZemaitisLa Educación Ambiental Integral: un derecho de la ciudadanía hacia un ambiente sano, digno y diverso. 
+Luciano Marcos Roussy
+La inclusión educativa en el Nivel Inicial: una mirada compartida y un horizonte común.  Sebastián 
+Urquiza, Daniela Larocca, María Eugenia Lapenda y Graciela Pedroche
+La organización de la enseñanza. Laura Grisovsky
+Áreas de enseñanza en el diseño curricular. Ana Malajovich
+Formación personal y social. Isabelino Siede
+Prácticas del lenguaje.  Adriana Bello con la colaboración de Claudia Molinari
+Matemática. María Emilia Quaranta y Beatriz Moreno
+Ambiente social y natural.  Verónica Kaufmann, Claudia Serafini, Adriana Serulnicoff y Floriana Vallejos
+Efemérides en la educación inicial.  Adriana Serulnicoff y Floriana Vallejos
+Juego.  Gabriela Valiño
+Educación Artística. Daniel Fabián, Silvana Avalos y Florencia Urdaniz
+Literatura.  Marita Reinoso
+Teatro.  Cuerpo docente de la Universidad Nacional del Centro de la Provincia de Buenos Aires 
+(UNICEN). Por el Profesorado y la Licenciatura en Educación Inicial (Facultad de Ciencias Humanas): 
+Josefina Villamañe, Graciela Carpinacci y Yanina López. Por el Departamento de Educación Artística de la Facultad de Arte: María Marcela Bertoldi, Araceli De Vanna, María Cristina Dimatteo y Victoria Rodríguez
+Música.  Eleonora Orengo
+Expresión Corporal.  Ingrid Bossero
+Educación Visual.  Cielo Salviolo y Valeria Dotro
+Educación digital.  Gabriela Negri
+Educación Física. Leonardo Troncoso, Mónica González, Valeria Cuenca, Marcela Mel y Andrea Parodi
+Agradecimientos
+Agradecemos la lectura crítica y las sugerencias de los equipos docentes, directivos y de inspección 
+del Nivel Inicial de toda la Provincia, de las organizaciones sociales que se ocupan de la primera infancia y de sus educadoras y educadores, de los gremios docentes, de las universidades nacionales, el CIBA y de los Institutos de Formación Superior de educación inicial. Así como los aportes de las familias que participaron del proceso de consulta.
+Agradecemos al conjunto de colegas y especialistas que nos acompañaron: Cecilia Bernardi, Laura 
+L. Bianchi, Daniel Brailovsky, Pilar Corbeñas, Viviana Dinaro, el Equipo Técnico Regional (ETR) de Matemática de Nivel Inicial, Patricia Fautario, Lila Ferro, Silvina Gabrinetti, Sandra Andrea Garate, Elsa Godoy, Marita Gómez, María de los Ángeles “Chiqui” González, Andrea Grynberg, Héctor Heim, Mercedes Lucero, Andrés Margulis, Andrea Ocampo, Marcela Oliver, Julieta Repetto, Natalia Richiardi, Mariana Salvalai, Bettina Sasson, Gustavo Schujman, Elisa Spakowsky, Silvina Szejnblum, Alina Tallone, Florencia Taubas, Marcos Varettoni y Liliana Zacañino. Y, en especial, al equipo de la Dirección Provincial de Educación Inicial: Natalia Bonavita, Anabel Cadario, Laura De Miguel, Cristina Fernández, Liliana Labarta, Patricia Kaczmarzyk, Silvina Mazzoleni, Graciela Merino, Diana Paolini, María del Carmen Rimoli y Esdenka Sandoval. Todas y todos hicieron valiosos aportes que intentamos integrar en este texto como parte de un proyecto colectivo.
+Agradecemos los aportes y el acompañamiento de Mirta Marina y el equipo de la Dirección de 
+Educación Sexual Integral, y de Gabriela Tolosa y el equipo de la Dirección de Ámbitos de Desarrollo de la Educación. Asimismo, a todas las jefaturas regionales y distritales que se constituyeron en una pieza clave en la construcción de esta propuesta curricular.
+Por último, a nuestras infancias bonaerenses, protagonistas principales de esta propuesta 
+de enseñanza.
+Instructivo para navegar esta publicación 
+Para utilizar los elementos interactivos que incorpora esta versión digital del Diseño Curricular para la 
+educación inicial es necesario:
+Descargar el documento en una computadora.
+Tener instalado Adobe Acrobat Reader , programa gratuito para ver e imprimir documentos PDF .
+Enlaces internos
+Entre contenidos
+Hacer clic en la banderita de color que sugiere contenidos 
+asociados al texto para dirigirse al capítulo correspondiente. 
+Barra de navegación
+En las áreas de enseñanza se encuentra la siguiente barra de navegación:
+Sus funciones son:
+Orientar el apartado del capítulo en el que se encuentra quien está leyendo el documento.
+Dirigir automáticamente al apartado que se desea al hacer clic en el círculo. Por ejemplo: Si una 
+persona está leyendo Evaluación y desea consultar Propósitos, basta con hacer clic en la barra y se dirigirá al contenido buscado.
+Enlaces externos
+Para poder utilizar esta función es necesario tener conexión a internet.
+Hipervínculos en el cuerpo del texto y en notas al pie
+Hacer clic en los textos celestes para dirigirse a videos, documentos y otros contenidos alojados en la web. Por ejemplo:
+La escuela alberga, transforma y transmite memorias en plural fruto de las historias personales, familiares, barriales, de las comunidades, de la Provincia y del país ( El árbol 
+de las abuelas. Itinerarios entre infancias y memorias ).Educación 
+Artística
+
+
+
+En el marco de la gestión se definió una ambiciosa política curricular por considerarla necesaria para 
+el sistema educativo bonaerense y cuyo objetivo es la evaluación, revisión, actualización y elaboración de diseños y propuestas curriculares.
+Los procesos de construcción curricular implicados se iniciaron en 2020 y el plan de trabajo contempló 
+distintas líneas de acción. Cabe señalar que parte de dichas tareas también se realizaron durante la situación excepcional de pandemia combinándolas con la elaboración del curriculum prioritario para cada nivel y modalidad estableciendo los irrenunciables a ser enseñados en el marco de la excepcionalidad que se estaba transitando.
+En paralelo se avanzó en la construcción de las definiciones de la política educativa bonaerense, se 
+establecieron las prioridades y la hoja de ruta que establecía sus etapas.
+En ese marco las definiciones y decisiones de política curricular y la metodología de trabajo fueron 
+centrales para que las distintas direcciones dependientes de la Subsecretaría de Educación avanzaran de manera sostenida.
+El sistema educativo bonaerense, con sus más de 21.000 instituciones educativas, es un sistema 
+en constante crecimiento y expansión, tanto en términos cuantitativos como en su misión político pedagógica de garantizar el derecho social a la educación de todas y todos los niños y las niñas, adolescentes, jóvenes, adultas, adultos y adultas y adultos mayores bonaerenses.
+A partir de la decisión de llevar a cabo políticas públicas que se materialicen en acciones integrales 
+e integradas, la Dirección General de Cultura y Educación trabaja tanto en el mejoramiento de las condiciones materiales y edilicias que permitan garantizar trayectorias educativas en condiciones de dignidad e igualdad, como en la evaluación, la revisión, el diseño y desarrollo curricular en todos los niveles y las modalidades del sistema educativo.
+La construcción de las propuestas y diseños curriculares parte de la decisión política y la producción 
+realizada por equipos técnicos abocados a tal fin, y se nutre y desarrolla en procesos de consulta a las y los docentes, equipos directivos, supervisores, gremios docentes, campo académico y la comunidad educativa ampliada.
+Estos aportes son imprescindibles tanto para el análisis y la legitimación del proceso de diseño de 
+los documentos, como para su futura implementación en las aulas. El currículo es una conversación compleja, estructurada por el compromiso ético con la alteridad (Pinar, 2014). En este marco se desarrollan los procesos de definición curricular que involucran las definiciones de política educativa y cultural de nuestro gobierno, para ponerlas en diálogo con las demandas, las preocupaciones y los anhelos acerca de la herencia cultural que distintos sectores de la sociedad esperan que se transmita y que necesariamente será resignificada en las instituciones educativas de la provincia al implementarse.
+Se trata de un proceso dialógico, público, democrático y permanente cuya finalidad es la mejora de la 
+enseñanza y, consecuentemente, de los aprendizajes. El compromiso es trabajar para una educación pública de calidad en la provincia de Buenos Aires.DIRECCIÓN GENERAL DE CUL TURA Y EDUCACIÓN
+SUBSECRETARÍA DE EDUCACIÓNPolítica curricular 2020-2023
+Presentación de los diseños y las propuestas curriculares
+Presentación de los diseños y las propuestas curriculares
+Esta propuesta forma parte del proceso de actualización curricular del Diseño Curricular para la 
+educación inicial. En el 2021, la Dirección Provincial de Educación Inicial asume la decisión de iniciar un proceso de consulta a todo el nivel de gestión estatal, privada y jardines comunitarios en todo el territorio bonaerense, con el objeto de dar respuesta a los nuevos marcos normativos y desafíos educativos planteados. La misma consideró la necesidad de establecer un marco político pedagógico que reconozca el valor del cuidado y la enseñanza, reoriente los nuevos propósitos, contemple la incorporación del área de Juego, la renovación de contenidos y, en especial, incluya orientaciones claras para la organización de la enseñanza en un interjuego entre los diferentes contextos en los que se desarrolla la educación inicial de la provincia. Asimismo, plantea de modo transversal e integral las perspectivas de la Ley de Educación Ambiental Integral, la Educación Sexual Integral y la Educación intercultural y la inclusión educativa.
+El proceso de participación democrática en la construcción curricular incluye una dimensión formativa 
+que fortalece la posición enseñante de sus docentes, inscribiendo a la enseñanza en el lugar central que requiere la educación de la primera infancia bonaerense.
+Un Estado que interviene para equilibrar desigualdades en clave de derechos es el compromiso 
+asumido por el equipo de la Dirección General de Cultura y Educación siempre pensando en todas y todos las y los estudiantes, sus experiencias vitales y trayectorias educativas, en las y los docentes, en las historias de las instituciones y, especialmente, contribuyendo con el porvenir de la educación bonaerense para construir colectivamente una sociedad más justa y una ciudadanía cada vez más democrática.
+Claudia Bracchi
+Subsecretaria de EducaciónAlberto Sileoni
+Director General de Cultura y Educación
+1. Marco político-pedagógico
+1.1. La educación inicial de la provincia de Buenos Aires: 
+una apuesta al porvenir
+1.2. Interculturalidad: una perspectiva hacia la construcción 
+de lo común en lo plural1.3. La Educación Sexual Integral: entre la transversalidad 
+y la integralidad1.4. La Educación Ambiental Integral: un derecho de la 
+ciudadanía hacia un ambiente sano, digno y diverso
+1.5. La inclusión educativa: una mirada compartida y un 
+horizonte común
+2. Propósitos generales de la educación inicial
+3. Orientaciones para organizar la enseñanza
+4. Áreas de enseñanza en el Diseño Curricular
+4.1. Formación personal y social
+4.2. Prácticas del lenguaje
+4.3. Matemática
+4.4. Ambiente social y natural
+4.4.1.  Efemérides en la educación inicial
+4.5. Juego
+4.6. Educación Artística
+4.6.1.  Literatura
+4.6.2.  Teatro
+4.6.3. Música
+4.6.4. Expresión Corporal
+4.6.5.  Educación Visual
+4.7. Educación digital
+4.8. Educación Física
+5. Bibliografía citada13
+1423
+31
+42
+47
+52568386
+107
+139
+191
+228
+232
+257262297311324339357368385Índice
+
+14
+Marco político-pedagógico Diseño Curricular para la educación inicial1. Marco político-pedagógico
+1.1. La educación inicial de la provincia de Buenos Aires: 
+una apuesta al porvenir
+El sistema educativo de la provincia de Buenos Aires
+La provincia de Buenos Aires posee un sistema educativo con una larguísima historia. Las memorias 
+de maestras, maestros, educadoras, educadores, profesoras y profesores, pedagogas y pedagogos, directoras y directores de escuelas han dejado huellas, marcas pedagógicas que persisten e influyen de maneras diversas en nuestra educación, pero también por fuera de ella.
+Basta nombrar a Luis Iglesias, Carlos Vergara o a Juana Manso “para quien educar en la sociedad 
+conservadora del siglo XIX era y es un acto emancipatorio” (Educación Bonaerense, 2022, p. 3), o Herminia Brumana y su pensamiento sobre el género, la educación, la función de maternar y la cuestión de la desigualdad en los inicios del siglo XX.
+Cabe destacar también la figura de Jorge 
+Simini, vanguardia en la promoción del jardín de infantes como obligatorio para las salas de tres, cuatro y cinco años en 1946, autor de la ley que impulsó la creación de estas instituciones. Su visión atraviesa el compromiso histórico de la educación inicial bonaerense y reactualiza los legados de aquellas maestras que se formaron para atender los primeros años y crear las primeras instituciones educativas.
+Así, la educación temprana de la provincia de 
+Buenos Aires en toda su magnitud se inscribe en esta historia de herencias y legados que se actualizan en cada tiempo histórico.
+Educar en la provincia de Buenos Aires representa 
+un desafío y una apuesta constante por la ampliación del derecho social a la educación y la profundización de las transformaciones y derechos adquiridos.
+El alcance territorial de nuestro sistema educativo provincial se extiende a lo largo y ancho de sus ciento 
+treinta y cinco municipios e incluye a todos los niveles y las modalidades de enseñanza. Partimos del reconocimiento de la diversidad de formas de lo escolar existentes, de su constante crecimiento e invención, de los esfuerzos mancomunados de sus instituciones y un conjunto de actores sociales como protagonistas activos de dichos procesos, así como también de las dificultades, las tensiones, los problemas a ser superados y las contradicciones que perduran.
+Un horizonte de sentidos y de sueños por lograr se delinea cada día en el territorio bonaerense cuando 
+se abren las puertas de las escuelas y se cierran al caer la tarde o la noche para más de cinco millones de alumnas y alumnos. La educación pública bonaerense se anuda con la democracia como territorio de Foto del Archivo Histórico de la provincia de Buenos Aires Dr. Ricardo Levene.
+
+15
+Marco político-pedagógico Diseño Curricular para la educación inicialpaz y de respeto por los derechos humanos, desde la apuesta por “una escuela que se posiciona frente 
+a las disputas sociales valorando las prácticas culturales de los sujetos históricamente postergados, generando y ampliando en pos de la construcción de una sociedad más justa” (Educación Bonaerense, 2022, p. 4).
+La escuela que queremos está en movimiento
+1 y aspiramos que sea: “Una escuela democrática en 
+la que todas y todos puedan enseñar y aprender construyendo relaciones de igualdad, libertad y 
+justicia, y fortaleciendo lazos de solidaridad, cooperación y confianza; una escuela que se organiza optimizando los esfuerzos, recursos y capacidades estatales y sociales para garantizar el derecho a 
+la educación , produciendo y usando información, planificando y tomando decisiones en el marco de 
+la unidad del sistema; una escuela que se inscribe en un proyecto de desarrollo con igualdad a escala regional, provincial y nacional fortaleciendo la identidad bonaerense” (Ibidem, 2022, p. 4).
+En el marco del presente diseño curricular, el Nivel Inicial asume estas definiciones que bocetan la escuela que queremos como las coordenadas necesarias para recuperar parte de lo aprendido durante el bienio 2020-2021 y proyectarse en esta nueva etapa. En el tiempo reciente la construcción del vínculo educativo experimentado por el conjunto del sistema permitió “hacer escuela” y ampliar todas las formas de acercamiento a las niñas y los niños a partir del Plan de Continuidad Pedagógica.
+El mencionado Plan como política pública activa sostuvo la tarea de enseñar en el tiempo inédito que significó la pandemia a escala planetaria. Para un nivel educativo que trabaja ofreciendo y garantizando educación desde la cuna a niñas pequeñas y niños pequeños, sostener la centralidad de la enseñanza como el principio que orientó al conjunto del sistema educativo implicó un esfuerzo de presencia e invención notable. Las tranqueras y los muelles se transformaron en espacios pedagógicos y los puentes de diálogo y pasaje de saberes e intercambios con las familias permitieron conocer, más allá de lo conocido, las realidades no siempre visibles para trabajar de modo mancomunado.
+Se enfrentaron importantes desafíos: asistencias intermitentes, grupos reducidos y alternados, niñas 
+y niños ingresando sin sus grupos familiares, distribución de cuadernillos, cuentos viajeros como citas literarias cada noche, uso de radios locales con programaciones que incluyeron a las familias y niñeces, televisión local, promoción de la literatura infantil a través de locales del vecindario, entre otros. Se tejieron tramas comunitarias en zonas urbanas, suburbanas y rurales. Un tejido de sostén que como urdimbre educativa se entrelaza diariamente con las políticas provinciales de cuidado y enseñanza, las prácticas institucionales y la vida de las personas.
+La excepcionalidad se tornó para la escuela bonaerense, y en especial para el jardín de infantes, en una 
+oportunidad que permite y habilita, en una nueva etapa de construcción, llevar adelante una consulta y actualización curricular. El propósito central de la misma es mejorar la propuesta educativa para 
+garantizar las trayectorias escolares de todas las alumnas y todos los alumnos del Nivel Inicial de la 
+provincia de Buenos Aires en el marco de las políticas de cuidado y enseñanza.
+1 Pensar una escuela/jardín en movimiento implica conformar un nos-otras, nos-otros estable que articula sus prácticas 
+cotidianas en un tiempo cronológico marcado por el tiempo escolar, pero que se amplía a un tiempo abierto a nuevas preguntas 
+y experiencias. Asimismo, representa pensar como sujetos educativos a las niñas y los niños y establecer un vínculo educativo que incluye un tercer elemento: la cultura, las culturas en su diálogo con la educación y la transmisión.
+Véase, Redondo, P . (2016) La escuela con los pies en el aire. Hacer escuela, entre la desigualdad y la emancipación. Rosario: 
+Homo Sapiens.
+
+16
+Marco político-pedagógico Diseño Curricular para la educación inicialPrincipios y prioridades 
+El tiempo inédito vivido durante la pandemia comprometió 
+a todo el sistema educativo en la vinculación de cada niña y niño con la escuela; representó la implementación de políticas específicas asumiendo la responsabilidad pública por las infancias y su derecho a la educación. En este sentido, es importante destacar algunos de los diez principios que orientan y direccionan la tarea a nivel provincial, pero que sobre todo cobran presencia y traducción en acciones y propuestas de la micropolítica escolar.
+El primer principio que presenta el Plan de Trabajo 
+2022-2023 Educación Bonaerense es la centralidad de 
+la enseñanza . Esto es que la enseñanza ocupe el centro 
+de la tarea y que el aprendizaje sea garantizado en todos los niveles y todas las modalidades, ampliándose a la formación y a una nueva agenda que defina los temas centrales para debatir, abordar, analizar y producir los saberes pedagógicos necesarios. En particular, respecto del concepto de cuidado, con una densidad especial para la educación inicial que parte necesariamente de reconocer que es imposible enseñar sin cuidar y cuidar sin enseñar. Como principio pedagógico esto implica la transformación de normativas, condiciones y requisitos que limiten un enfoque de derechos y de políticas de cuidado.
+Otro principio para destacar es el de inclusión en clave de igualdad . La desigualdad continúa siendo 
+el talón de Aquiles de las sociedades latinoamericanas. El principio de inclusión implica garantizar el 
+acceso, la permanencia y el egreso con aprendizaje de todas y todos las y los estudiantes, pero también que en los itinerarios educativos se produzca la experiencia del lazo social de carácter filiatorio, que inscriba a niñas, niños, adolescentes, jóvenes, adultas y adultos en la sociedad desde una política de redistribución y reconocimiento (Fraser, 1987).
+La concepción de la identidad en tanto construcción social e histórica  sostenida como principio 
+responde a la prioridad y necesidad de atender, reconocer y poner en valor la multiplicidad de posiciones 
+identitarias en el territorio bonaerense. Es importante destacar que dicho proceso de construcción simbólica se sostiene en la defensa irrestricta de los derechos humanos. “La DGCyE sostiene y profundiza la búsqueda de Memoria, Verdad y Justicia como garantía del derecho de identidad de todas y todos, y como esencia del proceso educativo” (Educación Bonaerense, 2022, p. 10).
+Las perspectivas de la Educación Sexual Integral como derecho, la educación ambiental integral 
+y la educación intercultural  ofrecen un campo de trabajo educativo en un sistema atravesado por 
+las diferencias, las diversidades y las desigualdades. Para la educación de los primeros años, su reconocimiento y abordaje transversal representa un avance cualitativo significativo sobre el conjunto de su propuesta de enseñanza. Así como el derecho a la diferencia y la inclusión educativa como política de estado, la igualdad resulta un punto de partida en un camino compartido de corresponsabilidad entre la educación inicial y todas las modalidades que integran el sistema educativo provincial.
+La construcción de los nuevos problemas educativos que surgen de los actuales marcos normativos, 
+la propia experiencia histórica y política del sistema educativo provincial -en especial, del último El primer principio 
+que presenta el Plan 
+de Trabajo 2022-2023 
+Educación Bonaerense es la 
+centralidad de la enseñanza. 
+Esto es que la enseñanza ocupe el centro de la tarea 
+y que el aprendizaje sea 
+garantizado en todos los niveles y todas las 
+modalidades, ampliándose 
+a la formación y a una 
+nueva agenda que defina 
+los temas centrales para 
+debatir, abordar, analizar 
+y producir los saberes pedagógicos necesarios.
+17
+Marco político-pedagógico Diseño Curricular para la educación inicialperíodo-, la necesidad de fortalecer el sistema democrático para abordar integralmente el conjunto 
+de temas y problemas educativos que lo afectan, dibuja una línea de tiempo. Un tiempo de apertura y profundización del acceso al derecho social a la educación, pero sobre todo de respuestas renovadoras y atentas al cuidado y la enseñanza de las nuevas generaciones.
+La actualización y consulta curricular: participación y protagonismo
+La consulta curricular llevada a cabo por la Dirección Provincial de Educación Inicial desde mayo a fines de octubre de 2022 tuvo los siguientes propósitos:
+Instalar un amplio debate para iniciar un proceso de actualización curricular que sea el resultado de reflexiones y discusiones en las que participen diferentes actores que conforman la educación inicial en la provincia de Buenos Aires.
+Considerar en la elaboración de un documento curricular, los saberes, las experiencias 
+y las argumentaciones construidas en el sistema educativo del Nivel Inicial, así como de otros agentes del sistema educativo provincial: universidades públicas, gremios docentes, institutos de formación docente y organizaciones de la sociedad civil que se ocupan de las infancias.
+Producir un documento curricular que garantice derechos para las infancias y 
+esté orientado a la ampliación de los universos culturales de cada niña y niño del territorio bonaerense.
+Propiciar una mayor proximidad y retroalimentación entre lo que se propone 
+curricularmente y lo que en efecto acontece en las instituciones y las prácticas de enseñanza.
+Se planificaron etapas que garantizaron la participación, el diálogo y la producción de los propios documentos curriculares al calor de los aportes, debates e intercambios colectivos. En este sentido, se propusieron mesas de trabajo docentes, de directoras y directores, inspectoras e inspectores en un proceso de selección por distrito y a nivel regional.
+Se partió de una primera jornada institucional (en el mes de mayo de 2022) que representó un hito por 
+el grado de compromiso en la lectura, el debate, el estudio y la reflexión que aconteció en los más de cinco mil quinientos jardines de infantes de gestión estatal, privada y comunitarios. Las sugerencias de todos los equipos docentes fueron sintetizadas por el cuerpo de inspección y directivo de cada distrito. Esto permitió realizar una devolución general que recuperó los comentarios, las propuestas, las reflexiones y los cambios necesarios a tener en cuenta en la construcción de la presente actualización curricular, produciendo una escritura colectiva.
+La conformación de las mesas consultivas curriculares a nivel distrital y regional, posibilitó discutir 
+tanto la producción realizada como los primeros borradores de los capítulos para la actualización que se elaboraron. La potencia de los encuentros puso sobre relieve la importancia de los procesos de elaboración y producción curricular enmarcados en la participación democrática. Los mismos representan e incluyen una dimensión formativa que anticipa los posibles efectos de la actualización en marcha. En las siguientes etapas se reformularon los textos curriculares a partir de la consulta de los documentos producidos en el diálogo entre las y los docentes y el equipo curricular de la Dirección Provincial de Educación Inicial.
+Los centenares de espacios compartidos entre docentes, integrantes de equipos directivos y de 
+inspección junto a quienes escribieron los textos de los diferentes campos disciplinares dan cuenta 
+18
+Marco político-pedagógico Diseño Curricular para la educación inicialde un vínculo pedagógico de escucha, tarea compartida y argumentación pedagógico-didáctica en la 
+dirección planteada.
+Asimismo, durante el mes de agosto de 2022 se han realizado encuentros con familias en nueve 
+jardines de diferentes distritos de la provincia (conurbano e interior) para conocer sus opiniones acerca de la propuesta educativa del nivel y sus expectativas acerca de la escolaridad de niñas y niños. Para ello, se llevaron adelante grupos focales con noventa familias, en representación de los diferentes contextos y las diferentes realidades presentes en la provincia de Buenos Aires. La consulta a familias permitió captar lo diverso de las experiencias sociales, culturales y económicas de los grupos familiares y sus distintos lugares de pertenencia, y la presencia de un elemento común: el deseo de que sus hijas e hijos, nietas y nietos reciban en el Nivel Inicial, sobre todo, educación. Las voces de las familias destacan que envían a sus chicas y chicos a que aprendan.
+Los resultados de esta consulta ratificaron la necesidad de encarar la actualización curricular tomando 
+en cuenta el conjunto de los aportes recibidos. El camino recorrido ha sido intenso y expresa un estar en movimiento, un proceso de transformación. La consulta para la actualización curricular puso en juego la posibilidad de retomar la palabra, de implicarse en el estudio, en el respeto por la diferencia, el reconocimiento de la pluralidad de posiciones y el compromiso con la enseñanza y el derecho social a la educación de nuestras infancias bonaerenses.
+La educación inicial hoy: entre apuestas y desafíos
+El jardín de infantes es para gran parte de las infancias la primera experiencia de vínculo con el sistema educativo de la provincia de Buenos Aires y se extiende por todo su territorio urbano, suburbano, rural tanto en continente como en islas, en más de trescientos mil kilómetros cuadrados. Sus formas de atención escolar y niveles de expansión se conjugan para dar respuesta al derecho a la educación de las infancias bonaerenses, en particular, en términos de la universalización y la obligatoriedad sancionadas por la Ley de Educación Nacional Nº 26.206 y la Ley Provincial de Educación Nº 13.688. A pesar de los importantes esfuerzos realizados, persisten deudas. La principal es la desigualdad que requiere aún de un esfuerzo estatal sostenido para que sea garantizado, en articulación con la sociedad civil, el derecho a la educación de las niñas y los niños desde los cuarenta y cinco días a los cinco años cumplidos.
+Las instituciones del nivel de gestión estatal, 
+privada y de educación comunitaria en la provincia de Buenos Aires, representan el primer espacio público que recibe a niñas y niños como ciudadanas y ciudadanos. Su presencia institucional incluye más de cinco mil quinientos establecimientos entre ambas gestiones y se constituye en uno de los subsistemas más grandes de América Latina.
+La identidad de la educación inicial bonaerense 
+se ha construido a lo largo de su historia colectivamente por sus docentes, educadoras y educadores al calor de la vida de las instituciones junto con las familias y las comunidades en la disputa cotidiana por garantizar el derecho a la educación. Pero también se ha amasado en Las instituciones de Nivel Inicial son territorios de infancia.
+
+19
+Marco político-pedagógico Diseño Curricular para la educación inicialel marco de resistencias, luchas y debates en cada momento histórico y político. En especial, en 
+los períodos de gobiernos no democráticos que ejercieron represión y disciplinamiento del trabajo docente, la prohibición de libros de literatura infantil, el orden en el juego y el control autoritario de lo que se transmitía en los actos escolares y las reuniones con las familias para restringirlo al discurso oficial (Redondo, 2018)
+2.
+La presencia del nivel en los diferentes territorios fue adquiriendo formas de organización y trabajo específico que permitieron elaborar respuestas singulares de acuerdo con las necesidades de su crecimiento. La expansión y ampliación de la cobertura del Nivel Inicial de la provincia de Buenos Aires se ha articulado con sus formas de lo escolar, que comprenden: jardines de infantes en zonas urbanas y rurales, jardines maternales, unidades pedagógicas, jardines de carácter comunitario (JICC), jardines de infantes rurales de matrícula mínima (JIRIMM)
+3, salas maternales en escuelas secundarias, entre 
+otras. Asimismo, las políticas educativas se han entrelazado con el esfuerzo cotidiano de maestras y maestros desde los puntos más remotos y distantes en nuestras zonas rurales al conurbano más profundo y han permitido construir un vínculo pedagógico con las infancias bonaerenses que asume una identidad singular de una riqueza extraordinaria.
+Es importante reconocer la historia, la identidad y el caudal de experiencia de la educación inicial 
+bonaerense como punto de partida para el conjunto de sus propuestas de enseñanza y para la vida de las instituciones. La condición de posibilidad para garantizar una educación inicial de calidad en clave de igualdad es la democratización del vínculo pedagógico, comprendiendo dicha relación como una práctica educativa en cada contexto, en cada realidad local, “en el marco de transformaciones históricas, económicas, sociales, culturales, políticas que nos permiten comprender la realidad para poder comenzar a transformarla” (Pineau, 2022, p. 91).
+La centralidad de la enseñanza y la democratización 
+del Nivel Inicial son los objetivos principales en el proceso de actualización curricular, que se tradujeron propiciando que las y los protagonistas del oficio de enseñar sean parte activa en la construcción de esta propuesta.
+El presente documento curricular tiene como 
+propósito dibujar un horizonte de sentido de lo posible, delinear en términos prospectivos una carta de navegación, un plan de vuelo que incluya y garantice el derecho a la educación para el conjunto de las infancias bonaerenses y oriente el oficio, el trabajo de enseñar en la educación inicial.
+Las infancias y la educación expresan una relación entre generaciones, un gesto filiatorio de sujeción 
+de las nuevas generaciones al curso de la historia. La responsabilidad pública por el cuidado, la 
+transmisión y la enseñanza implica no dimitir de una posición generacional que permita asumir la 
+atención a la particularidad y el compromiso de inscribirla en los marcos de la época.
+2 La puesta en funcionamiento de la “Comisión de Verdad Histórica” de la Dirección General de Cultura y Educación 
+cuya función es la corrección, restauración y restitución de las fojas laborales de las trabajadoras y los trabajadores de la 
+educación que fueron cesanteados, quienes fueron detenidos-desaparecidos por la dictadura militar, permitió comenzar a recuperar la historia de docentes del Nivel Inicial de la provincia de Buenos Aires desaparecidas durante ese periodo, entre ellas: María Eloísa Castellini, profesora de música del JI Nº 905 del distrito de Merlo, desaparecida al salir del jardín el 11 de noviembre de 1975. Y Mirta Teresa Gerelli, maestra del JI Nº 901 y JI Nº 903 de Florencio Varela, desaparecida el 26 de febrero de 1977 cuyo legajo fue reparado en el ciclo lectivo 2022.
+3 DGCyE (2010). Resolución N° 3551/10. Modifica la Resolución N° 4196/02. Buenos Air es, La Plata: DGCyE.La centralidad de la enseñanza 
+y la democratización del 
+Nivel Inicial son los objetivos 
+principales en el proceso de 
+actualización curricular, que se 
+tradujeron propiciando que las y los protagonistas del oficio de 
+enseñar sean parte activa en la 
+construcción de esta propuesta.
+20
+Marco político-pedagógico Diseño Curricular para la educación inicialEducar representa un camino de tiempo, dice la filósofa María Zambrano. Educar en el Nivel Inicial 
+expresa “un encuentro entre generaciones en la filiación del tiempo” (Bárcena, 2012, p. 29), encuentro que incluye la relación de transmisión.
+Las infancias bonaerenses y el derecho a la educación
+Las instituciones educativas del Nivel Inicial de gestión estatal, gestión privada y de educación comunitaria representan territorios de infancia. Territorios donde se pone en juego cada día un verdadero trabajo educativo centrado en el cuidado y la enseñanza sostenido desde la hospitalidad. “La infancia constituye un campo social e histórico en donde la sociedad se impregna de una notable sensibilidad” (Bustelo, 2007, p. 15).
+Al abrir las puertas de los jardines, niñas y niños 
+se separan, frecuentemente por primera vez, de su grupo doméstico
+4 y se incorporan al espacio 
+público, estatal, privado y/o comunitario. Es relevante atender a la importancia de este proceso de socialización en corresponsabilidad con las familias y/o personas adultas a cargo, que dará apertura a un pasaje, a una trayectoria escolar que garantice la transmisión de una herencia y un mundo común. Este momento tan significativo “invita a un movimiento de bienvenida, de apertura, de cuidado de la novedad, de una infancia que irrumpe y desde su estar, nos interpela con su llamada y, desde su alteridad, nos convoca a poner en juego toda nuestra sensibilidad humana de compartir el mundo” (Rebagliati, 2021, p. 37).
+La educación inicial es el lugar y el tiempo para la enseñanza y el cuidado. Enseñar y transmitir 
+bagajes de conocimiento sensible y significativo a niñas y niños de edades tempranas en diálogo con la época, poner a disposición el mundo, los mundos, sin mercantilizar los procesos educativos (Masschelein y Simmons, 2014), le otorgan a la tarea educativa en el nivel una responsabilidad pública inconmensurable. En el marco de la legislación vigente, la educación inicial bonaerense asume una posición y una responsabilidad pública indelegable: la del cuidado y la enseñanza de calidad de las infancias bonaerenses en clave de igualdad, de derecho al ambiente, a la Educación Sexual Integral, desde un enfoque educativo inclusivo que pone en juego distintos saberes, experiencias e identificaciones en relación con el género y la sexualidad, la discapacidad, las nacionalidades y la diversidad étnica, las clases sociales y las diferentes territorialidades.
+El jardín crea igualdad en la medida en que produce un tiempo no fijado a las reglas del mercado, un 
+tiempo y espacio infantil que desmarque las biografías anticipadas y favorezca la construcción de un anti-destino (Frigerio, 1992; Nuñez, 2007). Inventar, entender y comprender las transformaciones del 
+4 Al referir a los grupos domésticos se incluyen a la diversidad de grupos familiares, como también instituciones de 
+abrigo, casas de niñas y niños, entre otras.En el marco de la legislación 
+vigente, la educación 
+inicial bonaerense asume 
+una posición y una 
+responsabilidad pública 
+indelegable: la del cuidado y 
+la enseñanza de calidad de 
+las infancias bonaerenses en clave de igualdad, de derecho 
+al ambiente, a la Educación 
+Sexual Integral, desde un enfoque educativo inclusivo 
+que pone en juego distintos 
+saberes, experiencias e 
+identificaciones en relación 
+con el género y la sexualidad, la discapacidad, las 
+nacionalidades y la diversidad 
+étnica, las clases sociales y las 
+diferentes territorialidades.
+21
+Marco político-pedagógico Diseño Curricular para la educación inicialestatuto de la infancia y del propio tiempo histórico que habitamos, permite ubicar a las instituciones 
+y organizaciones que atienden, cuidan y educan a las niñas y los niños en un lugar privilegiado, jerarquizado, democrático, en cada comunidad y en el conjunto de la sociedad. Para potenciar la educación como derecho es preciso comprender la importancia del inicio y del tejido de sostén que se requiere urdir entre las familias, las infancias y nuestras instituciones.
+Cada espacio y momento educativo ofrece la oportunidad 
+de reconocer la pluralidad y la polifonía de las voces y los mundos infantiles, al tiempo que, en el vínculo educativo con las alteridades, se introduce a niñas y niños en la relación con un mundo común.
+Educar en el Nivel Inicial de la provincia de Buenos Aires es nombrar a las infancias y a la enseñanza 
+como un acto político en clave de derecho. Sus significados más profundos se ligan con la necesidad de garantizar la consolidación y profundización de la democracia en el presente y el porvenir. La gestualidad de un nivel en su conjunto anclado en el dar la bienvenida, la hospitalidad, el cuidado y la enseñanza, pero que al mismo tiempo atiende en cada ceremonia mínima (Minicelli, 2013) la singularidad de cada niña y cada niño.
+Niñas y niños asisten a nuestros jardines de infantes con bagajes culturales que requieren 
+ser reconocidos, nombrados, respetados y puestos en diálogo con las prácticas educativas e institucionales. La pregunta por las infancias que evite generalizaciones es imprescindible para que la educación inicial aporte a la renovación de la sociedad a través de las generaciones, marcada por el encuentro y la transmisión. Atender esta cuestión sin reduccionismos ni simplificaciones nos ubica en una perspectiva histórico-cultural que pretende abrir matices, resonancias, significados y tensiones (Carli, 2011). Es preciso realizar un movimiento para atender, conocer y contextualizar en clave de igualdad la vida cotidiana de niñas y niños que comparten con sus familias los saberes que proporciona el trabajo como categoría social y la propia experiencia social y cultural de las comunidades donde habitan.
+Pensar el vínculo pedagógico como maestras y maestros, educadoras y educadores con las infancias 
+bonaerenses, nos interroga sobre la propia posición existencial y epistemológica que ocupamos como docentes, para salir del lugar que habitamos y situarnos en el de la indagación y la curiosidad (Kohan, 2020) en pos de acoger a las niñas y los niños desde su propio lenguaje como condición de toda relación educativa.
+Cada día, maestras y maestros, educadoras y educadores reciben a las infancias de islas en las 
+lanchas escolares; las infancias que crecen acompañando a sus familias en el “surco”, en la cosecha o en el “carro”, en la feria o en las tareas domésticas; las infancias de zonas serranas, en las grandes ciudades, en las actividades de la costa atlántica, en los penales junto a sus madres; las infancias indígenas, migrantes, afrodescendientes; las infancias de los parajes o que viven en monoblocks, en los pasillos de los núcleos poblacionales populares y asentamientos.
+La educación inicial bonaerense nombra a sus infancias en clave de derechos y esta propuesta 
+curricular propone calar aún más profundo en términos del reconocimiento de las discapacidades, la interculturalidad, el derecho al ambiente y a la Educación Sexual Integral, con el objeto de producir un salto cualitativo a lo largo y ancho de toda la provincia de Buenos Aires. Para que allí donde haya una niña o un niño, pueda ser alojada y alojado, recibida y recibido con la mayor hospitalidad, y para que todo lo que estemos en condiciones de ofrecer sea puesto a disposición. También para que las y los docentes puedan situarse como “aprendices” de las niñeces, que ofrecen un mundo: el de las infancias que transforman aquello que experimentan.
+Educar representa un camino de tiempo, dice la filósofa María Zambrano. Educar en el Nivel Inicial expresa “un encuentro entre generaciones en la filiación del tiempo” (Bárcena, 2012, p. 29), encuentro que incluye la relación de transmisión.
+Las infancias bonaerenses y el derecho a la educación
+Las instituciones educativas del Nivel Inicial de gestión estatal, gestión privada y de educación comunitaria representan territorios de infancia. Territorios donde se pone en juego cada día un verdadero trabajo educativo centrado en el cuidado y la enseñanza sostenido desde la hospitalidad. “La infancia constituye un campo social e histórico en donde la sociedad se impregna de una notable sensibilidad” (Bustelo, 2007, p. 15).
+Al abrir las puertas de los jardines, niñas y niños 
+se separan, frecuentemente por primera vez, de su grupo doméstico
+4 y se incorporan al espacio 
+público, estatal, privado y/o comunitario. Es relevante atender a la importancia de este proceso de socialización en corresponsabilidad con las familias y/o personas adultas a cargo, que dará apertura a un pasaje, a una trayectoria escolar que garantice la transmisión de una herencia y un mundo común. Este momento tan significativo “invita a un movimiento de bienvenida, de apertura, de cuidado de la novedad, de una infancia que irrumpe y desde su estar, nos interpela con su llamada y, desde su alteridad, nos convoca a poner en juego toda nuestra sensibilidad humana de compartir el mundo” (Rebagliati, 2021, p. 37).
+La educación inicial es el lugar y el tiempo para la enseñanza y el cuidado. Enseñar y transmitir 
+bagajes de conocimiento sensible y significativo a niñas y niños de edades tempranas en diálogo con la época, poner a disposición el mundo, los mundos, sin mercantilizar los procesos educativos (Masschelein y Simmons, 2014), le otorgan a la tarea educativa en el nivel una responsabilidad pública inconmensurable. En el marco de la legislación vigente, la educación inicial bonaerense asume una posición y una responsabilidad pública indelegable: la del cuidado y la enseñanza de calidad de las infancias bonaerenses en clave de igualdad, de derecho al ambiente, a la Educación Sexual Integral, desde un enfoque educativo inclusivo que pone en juego distintos saberes, experiencias e identificaciones en relación con el género y la sexualidad, la discapacidad, las nacionalidades y la diversidad étnica, las clases sociales y las diferentes territorialidades.
+El jardín crea igualdad en la medida en que produce un tiempo no fijado a las reglas del mercado, un 
+tiempo y espacio infantil que desmarque las biografías anticipadas y favorezca la construcción de un anti-destino (Frigerio, 1992; Nuñez, 2007). Inventar, entender y comprender las transformaciones del 
+4 Al referir a los grupos domésticos se incluyen a la diversidad de grupos familiares, como también instituciones de 
+abrigo, casas de niñas y niños, entre otras.En el marco de la legislación 
+vigente, la educación 
+inicial bonaerense asume 
+una posición y una 
+responsabilidad pública 
+indelegable: la del cuidado y 
+la enseñanza de calidad de 
+las infancias bonaerenses en clave de igualdad, de derecho 
+al ambiente, a la Educación 
+Sexual Integral, desde un enfoque educativo inclusivo 
+que pone en juego distintos 
+saberes, experiencias e 
+identificaciones en relación 
+con el género y la sexualidad, la discapacidad, las 
+nacionalidades y la diversidad 
+étnica, las clases sociales y las 
+diferentes territorialidades.
+22
+Marco político-pedagógico Diseño Curricular para la educación inicialEntre perspectivas, transversalidades y saberes
+En el proceso de construcción de esta actualización curricular, uno de los aportes singulares que 
+representa en sí mismo un salto cualitativo refiere a la inclusión de perspectivas que se proponen asumir desde una posición dialógica con el conjunto de orientaciones, saberes y experiencias desplegadas en las áreas de enseñanza.
+Este marco general presenta las principales perspectivas que se transversalizan en las diferentes áreas 
+de enseñanza y que, desde el inicio, ofrecen un marco y un punto de partida. Ello incluye los marcos normativos de cada una, como, por ejemplo, la Ley de Educación Ambiental Integral Nº 27.621/21, la Ley Nacional de Educación Sexual Integral (ESI) Nº 26.150/06 y su respectiva Ley Provincial N° 14.744/15, la Ley Nacional de Educación Nº 26.206 que incluye la educación bilingüe e intercultural desde 2006 y que se reafirma en la Ley Provincial de Educación N° 13.688/07, y el Marco Curricular referencial vigente (Resolución N° 4318/18).
+A partir de los acuerdos alcanzados y las definiciones político-pedagógicas asumidas se definieron 
+cuatro perspectivas a considerar: la intercultural, la de la educación ambiental integral, la de la Educación Sexual Integral y la que aporta la modalidad de educación especial para abordar la discapacidad en un reconocimiento de la diferencia en clave de igualdad. Como lo expresan con claridad los cuatro textos que se presentan a continuación, la transversalidad y la integralidad de las mismas es entendida como aquello que otorga sentido al conjunto de la educación inicial, pero que al mismo tiempo permite problematizar la tarea.
+El carácter integral de cada una de estas 
+perspectivas define y configura un territorio común, el cuestionamiento a las desigualdades, la discriminación, la estigmatización y las injusticias en cualquiera de sus formas. La inclusión se posiciona como proyecto sociopolítico en clave de igualdad, y el reconocimiento de las diferencias y el respeto de las identidades como política de Estado. El propósito es que las perspectivas presentadas sean incluidas desde el primer momento al planificar la tarea de enseñanza con cada grupo, pero también al definir el proyecto institucional y el trabajo con otros actores de la comunidad.
+Se trata, en síntesis, de pensar en un proyecto educativo que defiende la preservación de la naturaleza, 
+la igualdad de género, la protección de la salud, el cuidado de todos los seres vivos, la democracia participativa y el respeto por la diversidad cultural, desde una ética que promueva una nueva forma de habitar nuestra casa común. La educación ambiental integral, la educación intercultural y la ESI son una manera de ser y de estar en el mundo. Pero no con una mirada romántica, sino una mirada crítica 
+que asume un posicionamiento ético-político-pedagógico frente a la vida en el desafío de imaginar un 
+mundo más justo, que sea habitable para las nuevas generaciones que estamos educando.
+Por tanto, se propone un compromiso ético, estético, político y pedagógico que dé respuesta al derecho 
+a la educación de las infancias bonaerenses, una ampliación de las intervenciones, una deconstrucción de los estereotipos presentes naturalizados en nuestra cotidianidad escolar y un lugar destacado para el jardín de infantes como institución en la promoción de una sociedad más justa e igualitaria.
+La inclusión se posiciona 
+como proyecto sociopolítico 
+en clave de igualdad, y 
+el reconocimiento de las 
+diferencias y el respeto de 
+las identidades como política de Estado.
+23
+Marco político-pedagógico Diseño Curricular para la educación inicial1.2. Interculturalidad: una perspectiva hacia la 
+construcción de lo común en lo plural
+Derecho a la educación en perspectiva intercultural: 
+normas y disposiciones
+A partir de la Reforma Constitucional de 1994, 
+que reconoce la preexistencia de los pueblos indígenas, comienzan a producirse hitos en los procesos de visibilización y reconocimiento de derechos con la suscripción de convenciones internacionales sobre derechos de la infancia, pueblos indígenas, personas con discapacidad, migrantes, identidades de género y matrimonio igualitario, entre otras, y normativas sobre ESI y educación intercultural bilingüe.
+Entre 1985 y 2005 la legislación argentina, tanto 
+en el orden nacional como provincial, incluyó algunas dimensiones de reconocimiento y respeto a la diversidad cultural, en el marco de la vigencia de los Derechos Humanos. Se trató de un momento sociohistórico signado por un conjunto de políticas públicas de reconocimiento de derechos sociales, culturales y políticos de distintos sujetos sociales que, hasta no hace más de dos décadas, habían sido negados y/o silenciados.
+La Constitución de la provincia de Buenos Aires reivindica la existencia de los pueblos indígenas en el 
+territorio provincial, garantizando el respeto a sus identidades étnicas, el desarrollo de sus culturas y la posesión familiar y comunitaria de las tierras que legítimamente ocupan (artículo 36,  inciso 9). Dentro del nuevo marco político-jurídico la población indígena pasó de considerarse objeto de intervención en carácter de su vulnerabilidad a sujeto interpelado en pos de reconocerle jurídicamente derechos y prerrogativas específicas.
+Una educación escolar que se inscriba en un proyecto político-social con perspectiva intercultural 
+debe estar atravesada por iniciativas construidas entre las políticas públicas, instituciones escolares y comunidades. Los movimientos y organizaciones de Derechos Humanos y de pueblos indígenas así como de la población afrodescendiente, negra, asiática, gitana, migrante, las referidas a identidades territoriales, urbanas y rurales, entre otras, expresaron sus propuestas e iniciativas en relación con la educación, a la vez que, en el campo de las políticas educativas, se fueron desplegando normativas, planes y programas de inclusión de nuevas perspectivas vinculadas a la población indígena, migrantes, género, identidad sexual, lengua, diferencia física e intelectual, religión, clase social y territorio. La perspectiva intercultural requiere, a su vez, estar presente desde que niñas, niños y sus familias entran en contacto con espacios de escolarización inicial permitiendo la construcción de un sólido vínculo basado en el reconocimiento y respeto de la singularidad de las experiencias sociales y culturales que resultan relevantes no sólo para el nivel sino para toda la trayectoria escolar.Reconocer la diversidad cultural en el jardín permite comprender, compartir y ampliar nuestra lectura del mundo.
+
+24
+Marco político-pedagógico Diseño Curricular para la educación inicialEducar desde la primera infancia en perspectiva 
+intercultural implica trabajar en pos de la valoración de las diferencias como atributos inherentes y relevantes de nuestras sociedades. Inscribir una propuesta pedagógica en esta clave supone revisar aquellos repertorios escolares homogeneizantes y propiciar prácticas que reconozcan las múltiples identidades étnicas y nacionales, de género, de discapacidad, de los diversos territorios y otras, contribuyendo a alcanzar una experiencia escolar infantil plena para todas y todos. Asimismo conlleva la promoción de la igualdad desde los primeros vínculos con la escolarización en un marco de reconocimiento de diferencias, oponiéndose a cualquier discriminación por condición u origen social, de género o étnica, por nacionalidad, orientación cultural, sexual, religiosa o contexto de hábitat, por condición física, intelectual o lingüística; supone la comprensión de que la desigualdad constituye un problema de la sociedad que todas y todos sus miembros tienen que contribuir a revertir.
+La Ley de Educación de la provincia de Buenos Aires N° 13.688 se organiza a partir del reconocimiento 
+de la multiplicidad cultural como una característica de la población bonaerense donde hay grupos sociales que se relacionan, con diferencias económicas e históricas marcadas, empleando variedades dialectales del español u otras lenguas originarias de América (guaraní, quechua, qom, aymara, mapuche, etc.) o de otros lugares del mundo. La provincia de Buenos Aires ha recibido y sigue recibiendo corrientes migratorias internas y externas. Es así como entre sus finalidades y objetivos indica que se debe “promover la valoración de la interculturalidad en la formación de todos los alumnos, asegurando a los Pueblos Originarios y las comunidades migrantes el respeto a su lengua y a su identidad cultural” (Capítulo II, art. 16).
+Inscribir la educación inicial en perspectiva intercultural que vaya más allá de la asimilación y la 
+segregación, que se proponga transformar, empoderar y descolonizar las prácticas escolares requiere 
+construirla en base a relaciones de reciprocidad. La educación intercultural promueve el diálogo entre concepciones, cosmovisiones, formas de relacionarse, de participación, lenguas, variedades de lenguas, relaciones de poder involucradas en las interacciones humanas, para la co-construcción de conocimientos entre actores.
+En la provincia de Buenos Aires el español, que es la lengua oficial y hablada por muchas niñas y 
+muchos niños, coexiste con otras experiencias lingüísticas que no siempre son visibilizadas y/o reconocidas en el espacio de la educación formal, ya sea porque éstas son ocultadas -por toda una historia de estigmatización- o bien por desconocimiento. Mapuzugun o mapudungun, ava-guaraní, guaraní, quichua, wichí, aymara, romaní, chino mandarín, entre otras, así como las variedades del español, son parte de la experiencia cultural que niñas, niños y sus familias portan y deben ser reconocidas en el espacio escolar.Educar en perspectiva intercultural 
+(...) conlleva la promoción de 
+la igualdad desde los primeros 
+vínculos con la escolarización en 
+un marco de reconocimiento de 
+diferencias, oponiéndose a cualquier discriminación por condición u 
+origen social, de género o étnica, 
+por nacionalidad, orientación cultural, sexual, religiosa o contexto 
+de hábitat, por condición física, 
+intelectual o lingüística; supone la 
+comprensión de que la desigualdad 
+constituye un problema de la 
+sociedad que todas y todos sus 
+miembros tienen que contribuir a revertir.
+25
+Marco político-pedagógico Diseño Curricular para la educación inicialAtender a los modos en que las niñas y los niños nombran, la forma de organización de las frases 
+(cómo utilizan el plural y el género), pero también a los silencios, tratando de evitar asociarlo a un “déficit”, ofrece una oportunidad de trabajar la riqueza de las formas de hablar, volviéndose objeto de trabajo. En este sentido, en Prácticas del lenguaje se promueven diálogos en los que todas y todos puedan ser escuchados; se procura que en los espacios de diálogo no se produzcan silenciamientos, ni a niñas y niños ni a sus familias.
+El jugar de las infancias refiere a una práctica subjetiva, social y cultural. Constituye una expresión 
+cultural, una actividad situada en un contexto social y cultural, determinada y atravesada por intersecciones de edad, géneros, clases sociales, etnias y repertorios culturales diversos. El jugar, los juegos y el territorio dan cuenta de prácticas con historias que se tejen junto a las familias y la participación de comunidades con diferentes repertorios culturales. Los juegos tradicionales y populares como expresiones de las memorias y tradiciones propias de distintos grupos y pueblos se transmiten oralmente de generación en generación. Un conjunto de estos juegos es común para niñas y niños, como la rayuela, saltar a la soga, las escondidas, la casita, el veo veo, atrapar burbujas de jabón, entre otros. Estos y otros se juegan en distintos lugares del mundo y asumen distintos nombres; sus reglas tienen algunas variaciones y son un ámbito estratégico para promover diálogos con distintos protagonistas de la comunidad -abuelas, abuelos, madres, padres, distintos referentes del barrio- sobre distintas experiencias de ser niñas y niños. 
+La educación intercultural en el Nivel Inicial se compromete a comprender cada realidad, las 
+situaciones que la componen, los distintos puntos de vista que son parte de la cultura y del proyecto colectivo de un grupo social. Toda auténtica propuesta intercultural busca crear condiciones para superar la desigualdad y la discriminación a partir de valorar las diferencias. Solo en este sentido, los diversos intercambios culturales resultan mutuamente enriquecedores. Como sostiene Vázquez (2007), “la educación debe asumirse como un medio de promoción de autonomía, con responsabilidad ético-política, donde la apropiación del conocimiento no sea una repetición sino un estímulo para encontrar el camino propio, asumiéndonos plenamente como sujetos de la historia”.
+La educación intercultural implica la modificación de una concepción de sociedad donde todos 
+los grupos puedan estar genuinamente involucrados. Es una educación en plural que atiende las demandas y necesidades del conjunto de la sociedad construyendo relaciones entre miembros de diferentes culturas. Significa reconocer la diversidad cultural no como medio para ‘integrar’ a grupos marginados, sino como posibilidad para generar su participación en la construcción de un proyecto sociopolítico de inclusión que respete las identidades. Esto posibilita, en el Nivel Inicial, analizar las diferencias, las desigualdades, los conflictos, la asimetría, las cuestiones de poder, partiendo del diálogo para enriquecernos personal y colectivamente, en nuestras identidades, en nuestras maneras de ver el mundo, promoviendo una sociedad más justa.
+De la diversidad hacia la interculturalidad
+En las últimas décadas, las políticas educativas y las normativas que orientan el abordaje de la interculturalidad han aportado significativamente que la comprensión y el reconocimiento de las dimensiones socioculturales que configuran las historias de vida de niñas y niños, de sus familias y comunidades de pertenencia  son vitales a la hora de garantizar efectivamente el derecho a la educación.
+La pandemia profundizó configuraciones sociales de profunda desigualdad y gestó, por sus características y escala, otras formas de precarización, resquebrajamiento y distanciamiento en la vida cotidiana. Si bien las desigualdades persistentes, tanto en las condiciones económicas como 
+26
+Marco político-pedagógico Diseño Curricular para la educación inicialen las experiencias de vida, así como las relaciones de opresión, se extendieron y profundizaron, la 
+realidad nos mostró el inestimable e irremplazable significado del contacto y del encuentro cotidiano con y entre niñas y niños en la tarea pedagógica. Así, frente a una percepción más clara y extendida de la vulnerabilidad, hemos vivenciado la importancia de estructuras, instituciones, relaciones y prácticas en que confiamos, que siguen siendo necesarias para la continuidad de la vida y sin las cuales nos sentimos a la intemperie. Si eso no está, resultamos vulnerables, desposeídos, abandonados o expuestos a situaciones invivibles (Butler, 2020). Estar menos expuestos hoy requiere de gestos, acciones, prácticas de cuidado mutuo entre los seres humanos.
+El trabajo docente en el Nivel Inicial a lo largo de su historia ha estado comprometido con garantizar 
+los cuidados de niñas y niños que resultan fundamentales para llevar adelante la tarea educativa, así como también forman parte del sentido mismo de educar dado que contiene el cuidado de sí, de los otros y del medio ambiente. Los cuidados involucran un conjunto de saberes y prácticas que constituyen tanto la acción material y física de cuidar, como la preocupación, el interés, el afecto y la atención (Aguilar, 2019), brindando seguridad y protección. También exige, desde una perspectiva intercultural y a la luz de las experiencias educativas durante la pandemia, construir instancias de articulación entre visiones que pueden resultar, en determinadas situaciones, contrapuestas o divergentes en torno al cuidado. Jardines de infantes junto a familias, a otras instituciones (centros de salud, clubes barriales, comedores) y a las comunidades participan en construir, así como replantear cuando sea necesario, las condiciones para consolidar una red de cuidados dirigidas a las infancias.
+La perspectiva intercultural en educación da lugar a revisar críticamente y con perspectiva histórica el reconocimiento acerca de que las sociedades están conformadas por una multiplicidad de grupos sociales con sus diferencias culturales y sus identidades, caracterizadas por pluralidades étnicas, culturales y lingüísticas −que conviven en condiciones desiguales−. ¿Qué conjunto de relaciones sociales y políticas son necesarias para la igualdad? Siguiendo a Butler (2020) la igualdad surge de las relaciones entre personas, de sus vínculos y no como resultado de representaciones del sujeto individual, entonces, deriva de aceptar la interdependencia. Esto implica una nueva idea de igualdad, una concepción que se despliega en prácticas e instituciones, en nuevas formas de vida cívica y política. Este planteo que en apariencia parece distante se pone en juego en el día a día de las instituciones.
+La educación intercultural constituye un enfoque educativo inclusivo que busca incrementar la participación, el acceso a bienes materiales, culturales y simbólicos y servicios a fin de superar la discriminación y favorecer la comunicación entre los miembros que se inscriben en vinculación con diversos repertorios culturales. Discriminación  remite a cualquier distinción, exclusión o restricción 
+motivada en una característica innata o adquirida de la/s persona/s cuyo basamento es un prejuicio, y tiene como efecto obstaculizar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y las libertades fundamentales en los distintos ámbitos de la sociedad. Requiere considerar en el día a día de los espacios escolares el proceso de construcción y reconstrucción de identidades y diferencias étnicas, lingüísticas, religiosas, de género, sexualidad, El jardín de infantes es un espacio de múltiples 
+diálogos interculturales del que participan niñas, niños, familias, docentes y comunidad.
+
+27
+Marco político-pedagógico Diseño Curricular para la educación inicialdiscapacidad, clase social, generación, que componen los territorios a través de los grupos de infancias 
+que ingresan al jardín cada año lectivo.
+La educación intercultural significa también destacar la 
+centralidad de una concepción social e histórica de la niñez desde la perspectiva de su co-protagonismo. Niñas y niños participan activamente en la co-construcción del mundo social desde su participación como sujetos de derecho, de su ciudadanía. Esta lectura permite romper con la visión blanca, heterosexual, adultocéntrica, monocultural y monolingüe del mundo social que gestan prejuicios y formas de discriminación. El adultocentrismo expresa la cristalización de esos preconceptos que construyen modos de actuar, pensar y sentir de las personas según la edad que, a la vez, se relacionan con categorías como clase, género, etnicidad. Las infancias que atraviesan la educación inicial construyen identidades culturales no reductibles totalmente a la cultura de las personas adultas y lo hacen de manera local y singular al interior de los grupos de pares.
+En la provincia de Buenos Aires, las infancias y sus grupos familiares se identifican como pobladores 
+del Conurbano, migrantes del interior del país, de países vecinos y también asiáticos, del campo, isleños, gitanos, afrodescendientes y negros, indígenas, entre otros. Estos distintos grupos sociales comparten una vida común en el territorio bonaerense en tanto portan repertorios culturales diversos, no todos igualmente reconocidos. Pensar en perspectiva intercultural la educación inicial resulta estratégico, supone atender los distintos modos de entender lo social que se expresan en la vida cotidiana del jardín como valiosos e interesantes, en tanto enriquecen la experiencia escolar. Una educación de la infancia en perspectiva intercultural es relevante para todas las niñas y todos los niños, no sólo para quienes provienen de algunos grupos marcados como “diversos”, y tiene que conmover la escolaridad en su conjunto: la forma de entablar diálogos con las familias, que pueden organizarse de modos muy distintos de los que las instituciones y las y los docentes aprendieron, los modos de recibir a niñas y niños los primeros días de jardín, los dispositivos para conversar en torno a la crianza, los criterios a partir de los cuales elegir qué enseñar o las maneras de pensar el trabajo con las organizaciones del entorno del jardín (Thisted, 2021).
+¿Qué posibilidades ofrece la educación intercultural para el 
+trabajo de enseñar con niñas y niños en los primeros años de la educación inicial?
+El reconocimiento de la diversidad sociocultural en los procesos de escolarización contiene una 
+concepción constructivista de los procesos identitarios, en los que las historias y las memorias ocupan un lugar central, donde las experiencias de infancia de los sujetos –niñas, niños− son constitutivas de modos particulares de imaginación, cognición y acción. La referencia a contextos interculturales alude a relaciones, vínculos y diálogos entre diversos modos de jugar, conocer, imaginar, actuar y aprender. Este presente requiere continuar dotando de sentido a las prácticas educativas junto a niñas y niños con inscripción en diferentes grupos socioculturales que manifiestan diversas formas de saber, actuar, decir, hacer y sentir y registrar los nuevos procesos socializadores.Las infancias que 
+atraviesan la educación 
+inicial construyen 
+identidades culturales 
+no reductibles 
+totalmente a la cultura de las personas adultas 
+y lo hacen de manera 
+local y singular al interior de los grupos 
+de pares.
+28
+Marco político-pedagógico Diseño Curricular para la educación inicialEl enfoque intercultural fundamenta políticas, discursos y prácticas a fin de promover y potenciar 
+acciones que contribuyan a combatir los diferentes tipos de discriminación (como el racismo, el sexismo y el capacitismo) que marcan, lastiman, duelen a las infancias, así como otras formas de injusticia que las atraviesan. El capacitismo involucra, en una primera instancia, creencias, procesos y prácticas que se organizan alrededor de una noción de cuerpo normativo a partir del cual se afirman como valiosas ciertas capacidades corporales que se deben poseer, conservar o adquirir. Más recientemente, el paradigma capacitista promueve ciertas capacidades al tiempo que otras son señaladas como no relevantes, posición que fomenta las jerarquías de derechos y la discriminación hacia otros grupos, como en el caso de las personas con discapacidad (Toboso Martín, 2017). Entre otras derivaciones, estas formas de discriminación se tornan muchas veces imperceptibles o devienen en la patologización y medicalización de las infancias. 
+El sexismo da cuenta de la discriminación en relación con el sexo biológicamente considerado sobre 
+el cual se determinan ciertos atributos socioculturales. Así, la diferencia sexual se convierte en 
+desigualdad social propiciando formas de subordinación y dominación que reafirman el binarismo de género desde una perspectiva biologicista y desvalorizan a las mujeres e identidades no hegemónicas (LGTBIQ+). Las experiencias llevadas adelante en las instituciones del nivel muestran cómo la Educación Sexual Integral (ESI) viene orientando el diseño de propuestas educativas que alojan los cuerpos de las infancias en sus diversidades sexo-genéricas, entendiendo que devenir sujetos sexuados es un proceso que se construye a lo largo de una historia personal y colectiva, a la vez, social, cultural y política. En los jardines se abordan junto a niñas y niños temas como la igualdad de trato, el cuidado y respeto del propio cuerpo y del cuerpo de la otra o del otro, el resguardo de la intimidad, la expresión de los sentimientos y afectos y el derecho a la identidad de género, participando activamente en la construcción de una sociedad sin violencia de género.
+El racismo  genera la inferiorización de un grupo sobre otro a partir de 
+la racialización de las diferencias. Dicha racialización está enraizada en visiones que esencializan cuestiones de género, étnicas, de clase social, territoriales y religiosas, convirtiéndolas en barreras insuperables y dando lugar a procesos de estigmatización que, en nuestro país, se dirigen con frecuencia a la población indígena, afrodescendiente, gitana, migrante y de barrios populares. Las y los docentes cuando realizan actividades con juguetes, cuentos, canciones, ilustraciones que visibilizan la pluralidad étnica y cultural de nuestra sociedad, movilizan interrogantes y reelaboraciones acerca de estos prejuicios en la vida social, participando en la lucha contra el racismo y la xenofobia.
+Dentro de la acción pedagógica, una mirada intercultural genera preguntas acerca de qué diferencias y diversidades culturales se encuentran en el trabajo de enseñar, cómo se enlazan las relaciones de las y los docentes con niñas y niños, las que ellas y ellos mantienen entre sí dentro de los grupos de pares, así como también los modos en que institucionalmente los jardines se relacionan con familias y comunidades. Aporta una noción revisada y deconstruida de capacidad, cuestionando los conceptos de autonomía e independencia de las niñeces elaborados desde la posición de las personas adultas. Así, la noción de desarrollo infantil se aborda de modo situado, según las condiciones de vida de cada niña o cada niño, lejos de parámetros normativos como sucedía con género y discapacidad.
+Una iniciativa posible es construir dentro del espacio del jardín de infantes una ludoteca intercultural 
+como lugar de encuentro intergeneracional alrededor de distintos tipos de juegos, juguetes y objetos 
+
+29
+Marco político-pedagógico Diseño Curricular para la educación inicial(imágenes, fotografías, grabaciones, tejidos, máscaras, figuras de tela o barro, pequeños instrumentos) 
+transmitidos y recreados por familias y comunidades. Programar sesiones de juego entre niñas y niños para componer, armar, recrear, diseñar y participar desde sus propias experiencias culturales posibilita abordar prejuicios y estereotipos emergentes, permite profundizar el conocimiento mutuo  
+entre niñas y niños, promover la solidaridad y la cooperación, experimentar distintas formas de comunicación, como la comunicación no verbal usando gestos o señas, entre otras propuestas, a la vez que moviliza y promueve interacciones e intercambios entre miembros de la comunidad.
+La multiplicidad de formas de introducir la interculturalidad en la educación de niñas y niños por 
+parte de las y los docentes muestra que es siempre una construcción continua, que no hay una única forma de abordarla y da lugar a prácticas pedagógicas que imaginan y recrean nuevas lecturas de las tramas socioculturales. Por eso, se entiende como una estrategia, acción y proceso permanentes de relación e interacción, en condiciones de respeto, legitimidad, simetría, equidad e igualdad. Su entendimiento, elaboración y posicionamiento como proyecto político, social, ético y epistémico -de saberes y conocimientos-, afirma la necesidad de cambiar no sólo las relaciones, sino también las estructuras, condiciones y dispositivos de poder que mantienen la desigualdad, inferiorización, racialización y discriminación (Walsh, 2010). Supone, entonces, la revisión de las prácticas políticas e institucionales y el cuestionamiento de la desigualdad; la emergencia de prácticas ancestrales y la construcción colectiva de nuevas experiencias en el campo escolar; el conocimiento de múltiples repertorios culturales y la comprensión de las tensiones entre ellos; nuevas formas de abordaje en educación en relación con las familias, grupos e instituciones sociales y comunitarias.
+El jardín de infantes, en esta perspectiva es construido como un espacio de diálogos interculturales 
+que se despliegan en las propuestas de enseñanza en las salas, en los patios, en las reuniones con quienes cuidan a la más pequeñas y los más pequeños, en los momentos de entrada y salida, en las conversaciones sobre las crianzas, en los actos escolares y el abordaje de las efemérides, entre otras.
+Estos espacios y encuentros se organizan a partir del reconocimiento de que existen distintas formas 
+de estar y pensar el mundo, de criar, de pensar las relaciones con el tiempo y el espacio, y también las relaciones que se establecen con la naturaleza, poniendo en cuestión las jerarquizaciones que las sociedades han construido acerca de que hay algunas perspectivas sobre formas de ser y estar en el mundo, de educar, que son más apropiadas que otras.
+Como propone Alicia de Alba (2020) darle sentido al trabajo escolar implica:
+(...) propiciar interpelaciones pedagógicas que inviten a respuestas discursivas, 
+político-culturales y humanas, que coadyuven al contacto cultural-humano, a la reconfiguración de nuestros vínculos sociales, políticos, culturales y pedagógicos, así como el vínculo con la naturaleza, con la Madre Tierra. Desde lo educativo, se muestra la urgencia de una nueva y radical operación pedagógica capaz de construir vínculos y articular demandas, voces, valores, creencias, costumbres, juegos de lenguaje y formas de vida hacia la construcción de otra era 
+de la humanidad. Una que sea capaz de atender las demandas, las inquietudes, los sueños y 
+los corajes bajo la égida de una radical justicia política, social, cultural y educativa; que reúna las voces que exigen erradicar las abismales desigualdades sociales y económicas, acabar con la pobreza, tener servicios de salud de calidad, escuchar, atender, asumir, abrirse al feminismo y a la perspectiva de género, atender la crisis ambiental y el calentamiento global, respetar los derechos humanos, promover el contacto cultural y la interculturalidad, así como la inclusión y la educación para la paz. (pp. 292-293)
+30
+Marco político-pedagógico Diseño Curricular para la educación inicialEl diálogo intercultural involucra propiciar la circulación de puntos de vista, entenderlos desde su 
+visión del mundo y su jerarquía de valoraciones y, especialmente, aceptar que los diferentes repertorios culturales se influyen e interrelacionan mutuamente. Remarcar la importancia de conocer los procesos histórico-sociales y contextos en que esos saberes fueron construidos, evita reproducir la presentación de saberes descontextualizados que tradicionalmente han circulado en la escuela como “dados” y “universales”. La relación entre la humanidad y la naturaleza no ha sido pensada de un modo único, cuestión que la vigencia de un pensamiento eurocéntrico tendió a instalar. Para  los pueblos indígenas, 
+el ser humano es en y con la naturaleza, en una relación de solidaridad y continuidad. Así, la celebración de la Pachamama (Madre Tierra) visibiliza la presencia en el territorio bonaerense de otras formas de pensar, estar, cuidar y proteger nuestro ambiente natural y social. 
+El concepto de interculturalidad es útil siempre que no se olvide que tiene entre sus causas expresiones excluyentes y diferenciadoras de poder como las conquistas, las expulsiones y los desplazamientos forzados; y entre sus consecuencias, posiciones desiguales y conflictivas de existencia. Se trata de generar formas y canales para entablar un diálogo horizontal que permita la expresión y circulación de las diferentes miradas que, a su vez, interpelen lógicas de mercado que remiten a concebir la cultura como mercancía, al sujeto infantil como consumidor para adentrarnos en los modos en que se forjan los vínculos de las infancias con el medio ambiente, con la Madre Tierra.
+Los jardines de infantes comprendidos como territorios de infancia requieren proponernos abordar la experiencia escolar con un enfoque intercultural . En este sentido, la subjetividad y la experiencia 
+se tornan fuentes principales de un conocimiento práctico sobre el mundo, que se produce en las relaciones entre niñas y niños privilegiando el punto de vista de los sujetos implicados en los procesos educativos. La perspectiva intercultural orienta a que toda situación educativa implique una innovación/transformación pedagógica y curricular que parta “(...) no sólo de distintos contenidos o experiencias culturales, sino también de procesos de interacción social en la construcción de conocimientos” (Walsh, 2001, p. 15). Elsie Rockwell (2000) recuerda que cuando queremos comprender lo que sucede a diario en nuestras instituciones educativas nos encontramos inevitablemente con la cultura. A fin de comprender estos complejos procesos es imprescindible penetrar en la red de relaciones entre la cultura escolar, la cultura de cada escuela y las culturas sociales de referencia  (Candau, 2011). 
+Entender sus puntos de encuentro, ruptura y conflicto posibilita percibir que el proceso educativo es una práctica social en que están presentes las tensiones inherentes a una sociedad que vive procesos de profunda transformación.
+Esta perspectiva ofrece la oportunidad de volver a visitar las experiencias y prácticas cotidianas 
+llevadas a cabo en los distintos espacios educativos en clave intercultural, con el objeto de hacernos nuevas preguntas con la participación de niñas y niños que posibiliten “inventar o errar” como lo expresó Simón Rodríguez.
+
+31
+Marco político-pedagógico Diseño Curricular para la educación inicial1.3. La Educación Sexual Integral: entre la integralidad y 
+la transversalidad
+El marco político y de derecho de la ESI
+A partir de la sanción de la Ley Nacional de Educación Sexual Integral N° 26.150/06, en nuestro país la 
+ESI se consagró como un derecho fundamental de todas y todos las y los estudiantes del sistema educativo, desde el Nivel Inicial hasta la Formación Docente Superior y, al mismo tiempo, una obligación del Estado en asegurarlo. En continuidad con los marcos normativos nacionales, la Ley Provincial de ESI N° 14.744/15 refrenda su obligatoriedad.
+La ESI se propone centralmente ampliar los 
+horizontes culturales sobre el conocimiento y cuidado del propio cuerpo y el de las y los demás, la construcción de comportamientos y prácticas de autocuidado; el reconocimiento de la afectividad y la reflexión sobre las relaciones interpersonales; el ejercicio de los derechos relacionados con la sexualidad; y la construcción de normas de convivencia basada en los principios de igualdad, no discriminación, trato digno y respeto a la identidad. En términos generales, se trata de un marco político y de derechos que se inscribe en crecientes procesos de democratización en materia de sexualidad y género, y en el avance de la promoción y protección de garantías fundamentales. Así, y al calor de cambios culturales, sociales y políticos muy profundos, la ESI como derecho se ha ido articulando con el tiempo también con otros derechos y leyes que le sucedieron, cuyo despliegue y concreción interpela el abordaje curricular, institucional y pedagógico en las escuelas.
+De este modo, tanto las demandas históricas por el acceso a los derechos sexuales y reproductivos, 
+por una mayor autonomía y decisión de las personas sobre sus cuerpos, por la igualdad en derechos civiles entre todas las personas y el derecho a la identidad de género autopercibida, así como también la lucha contra la discriminación y las múltiples formas de las violencias por motivos de género u orientación sexual, se han visto reflejadas en un conjunto de normativas, tales como la Ley de Salud Sexual y Procreación Responsable (25.673/03), la Ley de Prevención y sanción de la trata de personas y asistencia a sus víctimas (26.364/08), la Ley de Protección Integral para Prevenir, Sancionar y Erradicar la Violencia contra las Mujeres (26.485/09), la Ley de Matrimonio Civil entre parejas del mismo sexo (26.618/10), la Ley de Identidad de Género (26.743/12), la Ley Educar en Igualdad: Prevención y Erradicación de la Violencia de Género (27.234/15), la Ley Micaela (27.499/19), la Ley de Interrupción Voluntaria del Embarazo (27.610/20), la Ley de Atención y Cuidado integral de la Salud durante el Embarazo y la Primera Infancia (27.611/20) y el Decreto Presidencial de Reconocimiento del género no binario en el DNI (N°476/22).La ESI se propone centralmente 
+ampliar los horizontes culturales 
+sobre el conocimiento y cuidado del propio cuerpo y el de las 
+y los demás, la construcción 
+de comportamientos y 
+prácticas de autocuidado; el 
+reconocimiento de la afectividad y la reflexión sobre las relaciones 
+interpersonales; el ejercicio de 
+los derechos relacionados con la sexualidad; y la construcción de 
+normas de convivencia basada 
+en los principios de igualdad, 
+no discriminación, trato digno y 
+respeto a la identidad.
+32
+Marco político-pedagógico Diseño Curricular para la educación inicialLlevar adelante la educación sexual desde una 
+mirada integral supone también, considerando estos marcos, hacer de las escuelas espacios inclusivos y respetuosos donde todas las personas tengan derecho a la libre expresión, a vivir su orientación sexual y su identidad de género sin discriminaciones ni violencias. Por ello, la ESI, “(...) en tanto política de Estado, constituye un aporte necesario y fundamental para la construcción de una sociedad diversa, justa e igualitaria (…)” (CFE, Resolución Nº 419/22). Para el Nivel Inicial la ESI supone el enriquecimiento de los procesos de enseñanza y aprendizaje en pos de promover experiencias vitales más justas para las niñas y los niños.
+En los jardines, la ESI es un llamado a dialogar con los problemas que como sociedad tenemos en conjunto y con aquellos que son parte de la vida cotidiana de niñas y niños. Por mencionar los urgentes: el binarismo sexo-genérico, la desigualdad y la violencia de género, el maltrato y el abuso sexual en la infancia. Desde esa perspectiva, implica el trabajo de revisitar las prácticas e interpelar a las niñas y los niños para que puedan pensarse y pensar el mundo de manera crítica.
+El jardín y las salas como espacios de ejercicio de lo público, es decir, de la ciudadanía y de la 
+convivencia democrática con otras y otros, tendrán siempre como horizonte político-pedagógico a la igualdad y a la justicia curricular, entendida como la “(...) disposición de una estrategia educativa para producir más igualdad en todo el conjunto de las relaciones sociales al que está unido el sistema educativo” (Connell, 1997, p. 69). En esa dirección, la ESI es una apuesta a construir mayor justicia, más igualdad desde el reconocimiento y la resignificación de las diferencias y las diversidades, con más y mejores oportunidades para todas las niñas y todos los niños.
+Niñez, sexualidad infantil y representaciones adultas
+El abordaje de la ESI en los jardines de infantes supone revisar las representaciones acerca del lugar de la sexualidad de niñas y niños en la educación infantil. Desde su conformación como categoría moderna, la infancia ha sido pensada históricamente a través de los atributos de inocencia, pureza, dependencia, pasividad, tutelaje y asexualidad, entre otros. La dimensión de la sexualidad en la niñez, ha significado un problema recurrente en diferentes épocas para las familias, las maestras y los maestros y para la pedagogía en general. Ya sea como un “misterio de la vida” o a través de explicaciones basadas en la germinación de flores y plantas, lo cierto es que el acceso de niñas y niños a saberes sobre la sexualidad y la genitalidad, sobre los nombres socialmente acordados para nombrar las partes del cuerpo, las diferencias corporales, el origen de la vida y la reproducción, ha sido históricamente un asunto rodeado de dudas, incomodidades e inquietudes para el mundo adulto.
+En la actualidad encontramos aún representaciones generalizadas sobre la sexualidad y la identidad 
+infantil, por ejemplo, cuando creemos que “todavía son demasiado pequeñas y pequeños” como para saber qué desean, qué prefieren, qué les gusta. Al abrigo de determinadas ideas acerca de cómo son y deben ser las niñas y los niños respecto de la sexualidad, a las personas adultas muchas veces se nos dificulta la comprensión de sus interrogantes o inquietudes y de lo que expresan desde la exploración y curiosidad. Incluso solemos interpretar que son parte de un juego, como si ello le restara La ESI busca ampliar las experiencias de las niñas 
+y los niños desde un marco de libertad, igualdad, respeto y trato digno.
+importancia a sus vivencias y experiencias o como si en el propio desarrollo del juego no se elaborara la sexualidad.
+Sus preguntas sobre las temáticas que ven y escuchan en los medios de comunicación y redes 
+sociales, las hipótesis que construyen acerca del mundo, sus ideas sobre las diferencias con las y los demás y sobre cómo cambia su propio cuerpo, los modos de expresar corporalmente diferentes sensaciones, o bien la necesidad de ser nombradas y nombrados con una identidad diferente a la asignada en el momento del nacimiento, entre otras cuestiones posibles, son manifestaciones que siguen siendo muchas veces intolerables para las personas adultas. En este sentido, lejos de patologizar o sancionar el comportamiento de niñas y niños respecto de la sexualidad, el descubrimiento, la curiosidad, el autoerotismo, las implicancias de diferentes partes o zonas del cuerpo en la búsqueda del placer, la ESI otorga claves para comprenderlos como instancias centrales en la vida infantil y no como “signos de alarma” a reprimir o desoír, aún a sabiendas de la complejidad que significa abordar estas cuestiones en la educación inicial.
+A diferencia de la sexualidad adulta, “El interés sexual [de niñas y niños] es difuso e inespecífico, es decir, el interés sexual es más curiosidad que deseo. Las conductas sexuales infantiles son principalmente lúdicas, investigativas e imitativas; carecen de toda intencionalidad erótica adulta” (Grau, 2014, p. 80). En este sentido, “El niño necesita disponer de un conocimiento que promueva el saber sobre el cuidado de sí, y también un saber que refiera a reconocerse en los deseos y necesidades (…) En ocasiones, cuando el mundo de los adultos se cierra a la curiosidad infantil, produce un gobierno de lo oculto que deja afuera a los niños […] de manera indiscriminada y los coloca en un lugar vulnerable respecto de lo que necesitan saber sobre sí mismos, sobre otros o sobre su entorno” (DGCyE, 2008, p. 54).
+Sin lugar a dudas, la reflexión personal como personas adultas y docentes acerca de lo que nos sucede en torno a la educación sexual y sobre nuestros supuestos e ideas naturalizados, resulta crucial en el desarrollo institucional de la ESI dentro de los marcos normativos vigentes. Al ser una temática que concita diferentes aproximaciones y sobre la cual hay puntos de partida disímiles de acuerdo con los recorridos y contextos particulares, la ESI busca promover el ejercicio pedagógico de revisar el propio 
+posicionamiento  para poder identificar y despojarnos de prejuicios y prácticas 
+discriminatorias y patologizantes tanto en relación con lo que el jardín ofrece en términos de enseñanza como respecto de las experiencias que construyen las niñas y los niños en torno a la sexualidad.
+La ESI como perspectiva transversal en la educación inicial
+La transversalidad de la ESI en la organización institucional, las 
+situaciones emergentes y el currículum
+En esta propuesta curricular la ESI se encuentra planteada como perspectiva transversal, asumiendo 
+la integralidad en tanto enfoque amplio sobre la sexualidad. De este modo, integralidad y transversalidad están fuertemente imbricadas. Por integralidad  debe entenderse una manera de concebir la sexualidad 
+como parte constitutiva de todo sujeto y no como aspecto aislado de la vida reductible exclusivamente a lo genital o a las funciones reproductivas. La integralidad supone atender a las múltiples dimensiones que constituyen la sexualidad humana, desde sus aspectos biológicos, psicológicos, culturales, 
+
+33
+Marco político-pedagógico Diseño Curricular para la educación inicialimportancia a sus vivencias y experiencias o como si en el propio desarrollo del juego no se elaborara 
+la sexualidad.
+Sus preguntas sobre las temáticas que ven y escuchan en los medios de comunicación y redes 
+sociales, las hipótesis que construyen acerca del mundo, sus ideas sobre las diferencias con las y los demás y sobre cómo cambia su propio cuerpo, los modos de expresar corporalmente diferentes sensaciones, o bien la necesidad de ser nombradas y nombrados con una identidad diferente a la asignada en el momento del nacimiento, entre otras cuestiones posibles, son manifestaciones que siguen siendo muchas veces intolerables para las personas adultas. En este sentido, lejos de patologizar o sancionar el comportamiento de niñas y niños respecto de la sexualidad, el descubrimiento, la curiosidad, el autoerotismo, las implicancias de diferentes partes o zonas del cuerpo en la búsqueda del placer, la ESI otorga claves para comprenderlos como instancias centrales en la vida infantil y no como “signos de alarma” a reprimir o desoír, aún a sabiendas de la complejidad que significa abordar estas cuestiones en la educación inicial.
+A diferencia de la sexualidad adulta, “El interés sexual [de niñas y niños] es difuso e inespecífico, es decir, el interés sexual es más curiosidad que deseo. Las conductas sexuales infantiles son principalmente lúdicas, investigativas e imitativas; carecen de toda intencionalidad erótica adulta” (Grau, 2014, p. 80). En este sentido, “El niño necesita disponer de un conocimiento que promueva el saber sobre el cuidado de sí, y también un saber que refiera a reconocerse en los deseos y necesidades (…) En ocasiones, cuando el mundo de los adultos se cierra a la curiosidad infantil, produce un gobierno de lo oculto que deja afuera a los niños […] de manera indiscriminada y los coloca en un lugar vulnerable respecto de lo que necesitan saber sobre sí mismos, sobre otros o sobre su entorno” (DGCyE, 2008, p. 54).
+Sin lugar a dudas, la reflexión personal como personas adultas y docentes acerca de lo que nos sucede en torno a la educación sexual y sobre nuestros supuestos e ideas naturalizados, resulta crucial en el desarrollo institucional de la ESI dentro de los marcos normativos vigentes. Al ser una temática que concita diferentes aproximaciones y sobre la cual hay puntos de partida disímiles de acuerdo con los recorridos y contextos particulares, la ESI busca promover el ejercicio pedagógico de revisar el propio posicionamiento  para poder identificar y despojarnos de prejuicios y prácticas 
+discriminatorias y patologizantes tanto en relación con lo que el jardín ofrece en términos de enseñanza como respecto de las experiencias que construyen las niñas y los niños en torno a la sexualidad.
+La ESI como perspectiva transversal en la educación inicial
+La transversalidad de la ESI en la organización institucional, las 
+situaciones emergentes y el currículum
+En esta propuesta curricular la ESI se encuentra planteada como perspectiva transversal, asumiendo 
+la integralidad en tanto enfoque amplio sobre la sexualidad. De este modo, integralidad y transversalidad están fuertemente imbricadas. Por integralidad  debe entenderse una manera de concebir la sexualidad 
+como parte constitutiva de todo sujeto y no como aspecto aislado de la vida reductible exclusivamente a lo genital o a las funciones reproductivas. La integralidad supone atender a las múltiples dimensiones que constituyen la sexualidad humana, desde sus aspectos biológicos, psicológicos, culturales, 
+
+34
+Marco político-pedagógico Diseño Curricular para la educación inicialpedagógicos, políticos, económicos, religiosos y científicos. En ese sentido, también invita a revisar 
+ideas y concepciones naturalizadas que las personas adultas tenemos sobre la sexualidad y desde allí las expresiones sexuales de niñas y niños.
+Como perspectiva transversal la ESI incide en el modo 
+en que se configura la institución escolar en términos 
+organizacionales, pedagógicos y curriculares, de forma de garantizar su abordaje permanente y sistemático. En ese sentido, significa sostener siempre abierta la necesidad de repensar la vida cotidiana de los jardines de infantes desde un prisma que considere las diferentes aristas de la sexualidad que se ponen en juego en todo proceso educativo (así como en la vida misma). De allí que resulte imprescindible reconocer las variadas formas y posibilidades de concretar la ESI e instituirla en las articulaciones, intervenciones, prácticas y propuestas pedagógicas.
+En principio, la transversalidad implica asumir la ESI como 
+coordenada para pensar toda la organización institucional 
+de los jardines de infantes en las múltiples dimensiones en que se trama de la vida escolar, considerando las lógicas de funcionamiento, la significación de la tarea de enseñar a niñas y niños y respecto de cómo se concibe el propio rol, las maneras de construir y habitar los espacios, las formas de agrupamiento que se proponen, los modos de nombrar a las y los docentes y a niñas y niños, la manera de interpelar a las familias, las comunicaciones y carteleras, los actos y celebraciones. También las normas y acuerdos institucionales, y la producción de documentos, diagnósticos y evaluaciones. En esa línea, resulta clave incorporar la ESI en el proyecto institucional de los jardines, garantizando la sistematicidad, la organización y las orientaciones curriculares y pedagógicas necesarias para su implementación.
+Por otra parte, la transversalidad implica a su vez intervenir desde posiciones fundadas en los marcos 
+normativos de la ESI, de forma que “atraviesa (o debería atravesar) también el gesto . Esto es: las 
+maneras de abordar situaciones problemáticas y tramitarlas, las formas de concebir la relación pedagógica, la manera de construirla, etc. ” (Agulleiro et al, 2022, p. 8). En este sentido, una posición docente hospitalaria, sensible y atenta a las experiencias infantiles respecto de la sexualidad en la cotidianidad de las salas, en relación con lo que día a día les sucede a las niñas y niños, es crucial para el desarrollo de la ESI.
+Desde esta perspectiva, se torna necesaria la mirada atenta sobre aquellas situaciones, preguntas 
+o comentarios que de manera imprevista realizan niñas y niños o sus referentes familiares en las interacciones diarias en los jardines. En estos casos, se trata de pensar en qué medida tales situaciones emergentes  se vinculan con los contenidos de educación sexual y permiten enriquecer En principio, la 
+transversalidad implica 
+asumir la ESI como 
+coordenada para pensar toda 
+la organización institucional 
+de los jardines de infantes en las múltiples dimensiones 
+en que se trama de la vida 
+escolar, considerando las 
+lógicas de funcionamiento, 
+la significación de la tarea de enseñar a niñas y niños 
+y respecto de cómo se 
+concibe el propio rol, las 
+maneras de construir y 
+habitar los espacios, las formas de agrupamiento que 
+se proponen, los modos de 
+nombrar a las y los docentes 
+y a niñas y niños, la manera 
+de interpelar a las familias, las comunicaciones y carteleras, 
+los actos y celebraciones.
+35
+Marco político-pedagógico Diseño Curricular para la educación iniciallos procesos de enseñanza y aprendizaje relativos a la ESI, aprovechando así una oportunidad para 
+su puesta en juego.
+Sin embargo, puesto que la ESI es un derecho que no puede quedar librado a la demanda y situaciones 
+espontáneas de un grupo, su abordaje desde los imprevistos no es del todo suficiente. La ESI es especialmente por oferta: si la selección de contenidos quedara sujeta solo a una pregunta, inquietud particularizada o un problema en una sala, es probable que muchos otros aspectos significativos no tengan lugar. Es indispensable, entonces, inscribirla en un proceso más amplio de selección de contenidos y diseño de propuestas pedagógicas. Vale enfatizar que, entonces, la transversalidad no debería licuar contenidos y darlos por supuestos en las planificaciones. Por el contrario, su explicitación en las diferentes estructuras didácticas resulta clave para que su abordaje y enseñanza sean posibles.
+En consecuencia, la ESI abre el desafío de definir qué posibilidades tienen las diferentes áreas del 
+currículum  del nivel para articularse con los contenidos de educación sexual, evitando propuestas 
+aisladas o su exclusiva explicitación en el marco de efemérides, de una jornada específica pautada por 
+el calendario escolar, un taller, una actividad, un juego o una conversación en la sala. Precisamente, la ESI convoca a dialogar con la currícula general y las especificidades teórico-pedagógicas de la educación inicial, antes que presentarse como propuesta segmentada y diferenciada de las distintas áreas de enseñanza.
+La ESI busca enriquecer los contenidos de las áreas aportando problematizaciones, discusiones, 
+preguntas, perspectivas, etc. Incluir los contenidos de ESI en las diferentes estructuras didácticas del nivel y en articulación con las distintas áreas del currículum constituye, pues, un aspecto central en términos de su institucionalización. Para la selección de aquellos contenidos a articular en las propuestas de enseñanza, inicialmente resulta importante hacer un trabajo de contextualización para enmarcar de forma pertinente los propósitos, las intenciones pedagógicas y los materiales disponibles, de manera que la incorporación de la ESI no resulte forzada. Ello requiere considerar aspectos como las edades del grupo, las diferencias individuales, las grupalidades, las relaciones intersubjetivas dentro de las salas como en los jardines, entre otros criterios posibles.
+En esta actualización curricular, la ESI, su perspectiva y contenidos estarán articulados desde los 
+propósitos, los contenidos y las orientaciones para la enseñanza específicas en cada una de las áreas curriculares. La propuesta no agota la posibilidad de incorporar otros contenidos y temáticas que pudieran surgir desde las particularidades institucionales. Esta selección, por su parte, se basa en los Lineamientos y en los Núcleos y atiende a los propósitos pedagógicos de las diferentes áreas 
+curriculares de la educación inicial.
+De lo anterior se desprende que la evaluación de los contenidos de ESI no debiera considerarse en sí 
+misma independientemente del proceso de evaluación específico de las áreas con las que se articule y enriquezca, ya que es en esas vinculaciones que los contenidos cobran su entidad principal.
+Comunicar, conversar e invitar a las familias
+En los jardines es clave el trabajo conjunto que se pueda promover para compartir e informar a las familias -al igual que se hace respecto de otras áreas- sobre los contenidos de ESI que se abordan desde la perspectiva de la promoción y protección de los derechos de las niñas y los niños. Aun cuando en la Ley Provincial de ESI (14.744/15) se establece que no se debe solicitar autorización a los grupos familiares para abordar de manera explícita sus contenidos, es importante siempre abrir el diálogo y compartir inquietudes entre quienes integran la comunidad escolar.
+36
+Marco político-pedagógico Diseño Curricular para la educación inicialSi bien las familias no son destinatarias de la ESI como 
+sujetos del aprendizaje, sí tienen el derecho a saber qué se enseña. En este sentido, es deber de los jardines dar a conocer que se trabaja desde la ESI, cuáles son sus marcos normativos, qué contenidos y temas se proponen en las salas, de qué modos y en qué situaciones se abordan con niñas y niños. Esto puede acontecer en situaciones institucionalizadas, como en las reuniones donde se cuenta el proyecto del Jardín, o en conversaciones cotidianas relacionadas con algún emergente, inquietudes o preguntas a partir de los diálogos con niñas y niños. A las familias se les puede contar, además, que dentro del jardín los contenidos de ESI son también una forma de cuidar a niñas y niños desde la enseñanza y que los criterios pedagógicos siempre se fundamentan en la perspectiva de los derechos; y, fundamentalmente, como se especifica en el artículo 6 de la ley provincial de ESI, se trata de acompañarlas y acompañarlos promoviendo su libre elección y relaciones interpersonales más justas e igualitarias.
+Por otro lado, se trata de promover un intercambio abierto, permanente y respetuoso en relación con 
+las inquietudes, preocupaciones y necesidades de las familias en torno a las experiencias cotidianas de las niñas y los niños respecto de la sexualidad, reconociendo las múltiples miradas y perspectivas en juego. Lejos de juzgar a quienes son referentes de las niñas y los niños sobre sus formas y prácticas de crianza, o sobre sus concepciones sobre la sexualidad infantil, la principal responsabilidad desde el jardín en este punto es comunicar qué se enseña, cómo se organiza y planifica en relación con la ESI y qué propósitos se tienen desde esta propuesta.
+Si consultan cómo abordar un tema -dado que efectivamente las familias se acercan con dudas 
+legítimas y encuentran en los jardines un espacio de diálogo y apoyo para dirimir inquietudes respecto de la crianza-, resulta crucial contar la manera en la cual se suele abordar en las salas, pero sin erigirse en autoridad incuestionada. Esto último teniendo en cuenta que se trata de un campo heterogéneo, objeto de debates, y que operan a su vez una multiplicidad de criterios en cada decisión que se tome, de manera que cada familia construye su propio camino.
+En un marco de legalidad, respeto y cuidado, las familias hacen lo que pueden, lo que aprendieron, lo 
+que les genera menos incomodidad y/o lo que creen mejor. En rigor, desde los jardines no nos compete juzgar aquello que enseñan en las casas, ni el modo en que lo hacen, siempre que no se vulneren los derechos de las niñas y los niños. Por el contrario, se trata de asumir como institución una posición hospitalaria que aloje dudas e inquietudes que las familias, especialmente en la posibilidad de acercar espacios, instituciones y organizaciones de la sociedad civil (de salud, desarrollo social, derechos humanos, justicia, etc.) en la medida en que permitan elaborar respuestas, aportar saberes y recursos.
+Los ejes conceptuales de la ESI
+La integralidad como enfoque amplio sobre la sexualidad se vincula con los cinco ejes conceptuales de la ESI planteados en la Resolución  que, en su integración y entrecruzamiento, permiten abrir la Si bien las familias no son 
+destinatarias de la ESI como 
+sujetos del aprendizaje, sí 
+tienen el derecho a saber 
+qué se enseña. En este 
+sentido, es deber de los jardines dar a conocer qué 
+se trabaja desde la ESI, 
+cuáles son sus marcos normativos, qué contenidos 
+y temas se proponen en las 
+salas, de qué modos y en 
+qué situaciones se abordan 
+con niñas y niños.
+37
+Marco político-pedagógico Diseño Curricular para la educación inicialmirada sobre las posibilidades que tiene la ESI y sus fundamentos como una perspectiva institucional 
+y curricular necesaria. En esta línea, se consideran herramientas conceptuales desde las cuales poder seleccionar y complejizar los contenidos de enseñanza, de manera tal que toda planificación y propuesta que tome contenidos de educación sexual pueda ser revisada a la luz de estos ejes y sus correspondientes perspectivas y sentidos pedagógicos.
+Estos ejes, a su vez, pueden ser leídos en su articulación. Esto supone, por ejemplo, pensar la dimensión 
+de la corporalidad atravesada tanto por la afectividad (puesto que incluye el aprendizaje de la propia autoridad y el consentimiento sobre el cuerpo en tanto prácticas de autocuidado que se desarrollan siempre en interacción con las y los demás) como por la perspectiva de género y la diversidad. De igual modo, el ejercicio de la ciudadanía y la promoción de los derechos habilita formas democráticas de habitar el jardín de infantes que se aseguran a través del reconocimiento de la diversidad como una disposición a recibir y alojar a las niñas, los niños y a sus familias.
+Garantizar la igualdad de género
+Particularmente, la perspectiva de género  en sus desarrollos actuales contribuye a problematizar los 
+sentidos y las prácticas en torno a la construcción cultural sobre las masculinidades y feminidades , es 
+decir, respecto de los ideales socioculturales hegemónicos de “ser varón” y “ser mujer” (cómo deberían ser, hacer o sentir las personas según los roles de género asignados). Así, permite revisar las expectativas de comportamiento diferenciales y desiguales para varones y mujeres, especialmente en lo concerniente a los roles, las formas de expresar los sentimientos, de construir vínculos. Por ejemplo, el cuerpo masculino presupuesto desde el ejercicio de la fuerza, el poder, el dominio de los espacios públicos y el de las mujeres desde las características de debilidad, fragilidad, reproducción, pasividad y lo doméstico como espacio exclusivo.
+Problematizar los mandatos culturales 
+diferenciados para varones y mujeres junto con la desigualdad y violencia que entrañan constituye una apuesta fundamental para promover relaciones e identidades más libres, democráticas e igualitarias. En el trabajo pedagógico de los jardines se vuelve necesario visibilizar y cuestionar la desigualdad, los estereotipos y el propio binarismo sexo-genérico como lógicas desde las cuales se suele leer el mundo y como problemáticas que atraviesan socialmente a todas y todos. No se trataría de buscar reemplazar un deber ser por otro en estos asuntos, ni de prescribir un modo “correcto” de ser (sea cual fuese), sino de ampliar la oferta de sentidos, los discursos y repertorios, el horizonte de identificaciones, de categorías, desde donde las niñas y los niños puedan pensarse a sí mismos y a las y los demás.
+Ejercer los derechos
+El punto de partida es la concepción de las niñas y los niños como sujetos de derecho , a ser 
+escuchados y no discriminados, a la igualdad de oportunidades, a tener acceso a servicios de calidad, No se trataría de buscar reemplazar 
+un deber ser por otro en estos 
+asuntos, ni de prescribir un modo 
+“correcto” de ser (sea cual fuese), 
+sino de ampliar la oferta de sentidos, 
+los discursos y repertorios, el horizonte de identificaciones, de 
+categorías, desde donde las niñas 
+y los niños puedan pensarse a sí mismos y a las y los demás.
+38
+Marco político-pedagógico Diseño Curricular para la educación iniciala ser educadas y educados en la participación, a exigir el cumplimiento de sus derechos, de manera 
+que las instituciones del Estado, la comunidad y, en general, la sociedad civil, deban garantizarlos.
+Se destaca en este eje el derecho de niñas y niños a no ser maltratados, a la salud y al acceso a 
+condiciones dignas de higiene y, al mismo tiempo, la autoridad respecto de su propio cuerpo. Esto se traduce en la promoción de prácticas de cuidado relacionadas con la prevención de las diversas violencias y situaciones de vulneración de derechos como el maltrato infantil, el abuso sexual en la infancia y la trata de niñas y niños.
+Derechos fundamentales como el cuidado y el respeto por la integridad sexual de niñas, niños y 
+adolescentes, se encuentran en el centro de las responsabilidades públicas actuales en pos de asegurar el derecho a la dignidad, a no ser sometidos a violencias, discriminaciones o maltratos que atenten contra su integridad psíquica, física, sexual o moral, ni estar expuestos a la explotación sexual, como se señala en Ley de Protección de Niños, Niñas y Adolescentes (26.061/06). En relación con la detección de situaciones de vulneración de derechos los pasos a seguir están indicados en las normativas y disposiciones vigentes de la DGCyE
+5.
+El respeto por la diversidad
+La ESI como derecho educativo se articula, a su vez, con otros derechos humanos fundamentales y, en este movimiento, se convierte en un significante que colabora con incluir nuevas demandas sociales de identidades históricamente marginadas. En línea con el marco político-pedagógico señalado anteriormente, las nuevas leyes movilizan e interpelan a las instituciones educativas y las posiciones docentes, en tanto constituyen avances sustanciales en el reconocimiento de derechos a personas y grupos disidentes estigmatizados, patologizados y marginados por motivos basados en la identidad, la expresión de género y la orientación sexual. La diversidad como perspectiva, entonces, amplía la mirada para reconocer que las vivencias relativas a cómo las personas nos identificamos y cómo deseamos ser nombradas, tratadas y reconocidas son muy heterogéneas y, a veces desde muy temprana edad, ello puede coincidir o no con el género asignado. En esta línea, en los jardines el trabajo sobre el respeto por la diversidad tendrá que ver con volverse un lugar donde alojar a todas las niñeces y, por tanto, a las formas de ser, sentirse y expresarse.
+Vale destacar que no se trata de pensar lo diverso como una cualidad de determinadas personas o 
+grupos sociales y asumir desde allí una posición institucional que los aloja y habilita. En todo caso, se trata de un eje que invita a pensar la diversidad como inherente a la vida en común , 
+donde las diferencias que ocurren entre personas o grupos sociales, desde un punto de vista ético, no debieran provocar situaciones de discriminación, segregación o exclusión.  
+Dentro del jardín de infantes es una responsabilidad asegurar el pleno reconocimiento a la identidad 
+desde el trato digno  y el derecho a la no discriminación de las infancias travesti/trans, no binarias 
+e intersex. Las infancias travesti/trans atraviesan un proceso de transición de género , esto es: “(...) 
+el proceso mediante el cual la persona comienza a abandonar el sexo/género asignado al nacer, optando cómo presentarse a sí misma y al mundo en general en términos de la identidad de género autopercibida” (DGCyE, 2021, p. 4). Por su parte, la intersexualidad  refiere “(...) a todas aquellas 
+situaciones en las que el cuerpo sexuado de un individuo varía respecto al estándar de corporalidad femenina o masculina culturalmente vigente” (Cabral, 2005, p. 31), en relación con los cromosomas, las gónadas, los genitales internos y externos.
+5 Véase Comunicación 1/12. Guía de Orientación para la Intervención en Situaciones Conflictivas en el Escenario 
+Escolar. Año 2012.
+39
+Marco político-pedagógico Diseño Curricular para la educación inicialLa identidad de género  es la vivencia interna e individual del género tal como cada persona lo siente, 
+más allá de la asignación de sexo en el momento del nacimiento (Ley Nº 26.743/12). Respetar el 
+nombre autopercibido -elegido- y por el cual niñas y niños se reconocen e identifican es, entonces, garantizar el derecho a la identidad y, con ello, a la existencia. En relación con este eje, un recaudo necesario es el que tiene que ver con no naturalizar la existencia de “cuerpos femeninos” y “cuerpos masculinos”, teniendo en cuenta que no hay una relación directa o de determinación entre la genitalidad y los modos en que las personas se identifican.
+Al respecto, en la enseñanza de contenidos importantes como la escritura del nombre propio, es 
+fundamental respetar el nombre autopercibido por niñas y niños. La escritura del propio nombre trata de una escritura singular, que tiene una fuerte carga emocional. Esto es así porque el nombre propio escrito es parte de la propia identidad (Ferreiro, 1979).
+Dentro de este marco, la ESI no debe presentarse como una propuesta pedagógica prescriptiva sobre 
+conductas, comportamientos, expresiones o deseos. Por el contrario, su abordaje busca promover y habilitar formas libres y respetuosas de ser y de habitar los jardines, siempre teniendo como centro de las intervenciones la consideración de niñas y niños como sujetos plenos de derecho. De allí que sea necesario propiciar un ambiente respetuoso e inclusivo de la diversidad sexo-genérica, que garantice el trato digno y la libre expresión en las diferentes formas de ser de niñas y niños, al tiempo que contribuya en la construcción de la confianza, la libertad y seguridad para que todas y todos puedan expresar sus ideas y opiniones.
+Valorar la afectividad
+La conformación de la sexualidad desde la infancia es un proceso dinámico de autodescubrimiento que además ocurre en el vínculo con otras y otros. En este sentido, el trabajo con y desde la afectividad se articula a su vez con las prácticas de autocuidado y cuidado hacia las y los demás, el respeto de la intimidad personal y ajena, así como también con el rechazo de toda forma de violencia. De allí la importancia de enseñar a poder decir no ante situaciones que vulneren los derechos de niñas y 
+niños. Es por ello que “Cuando en la escuela se favorece el análisis y la expresión de emociones y sentimientos, se crean mejores condiciones para el abordaje de las distintas situaciones que pueden suceder (...). Tener presente el aspecto afectivo no implica anular o invisibilizar las tensiones o los conflictos que existen en todos los vínculos; por el contrario, nos permite dar cuenta de esas tensiones (que pueden manifestarse en enojos, peleas, cargadas, angustias asociadas a la sexualidad o el crecimiento) y abordarlas de la mejor manera posible para que no se resuelvan, por ejemplo, desde la violencia” (MEN, 2022, p. 13).
+En el jardín de infantes el abordaje de la afectividad tiene que ver con intervenciones tendientes a 
+promover formas de vinculación colectiva, de lazos de solidaridad y compañerismo. En este sentido, siguiendo a Brailovsky, “(...) los afectos se sitúan en el terreno de la intersubjetividad; lo afectivo es esencialmente relacional, representacional y situado” (Brailovsky, 2020, p. 176). En sus palabras, “Cuidar ese mundito en particular que es la sala implica cuidar las relaciones al interior del grupo, los modos de encontrarnos, de coincidir (…). En la sala, cuidamos cuando compartimos las experiencias del afecto, cuando mostramos que las cosas que pasan en el grupo nos pasan también a nosotros, a los adultos, a los docentes” (Ibidem, p. 83).
+Desde esta perspectiva, es cuidadoso también ofrecer espacios de comunicación y 
+escucha activa sin comprometer la libre expresión de lo que les sucede a las niñas y los niños, sienten o desean, ni hacerlo en función del control o la autorregulación 
+40
+Marco político-pedagógico Diseño Curricular para la educación inicialde sus conductas; en su lugar, es necesario habilitar y promover la escucha sin avasallamientos, visto 
+que se trataría de la exposición pública de las propias afectaciones.
+El cuidado del cuerpo y la salud
+Desde este eje se promueve la autonomía progresiva de las niñas y los niños respecto de los conocimientos, las actitudes y los hábitos en torno a las prácticas de autocuidado y la participación responsable del cuidado de las y los demás y del ambiente.
+Siguiendo a Calmels (2004), el cuerpo es una “insignia” en el sentido de que “se constituye en un 
+distintivo que me diferencia de otros cuerpos al mismo tiempo que me identifica con algunos: primero con los cercanos cuerpos de la familia, luego de la colectividad, que comparte usos y modos de manifestarse. De esta forma, el cuerpo se constituye en una insignia familiar y colectiva. Pensamos al cuerpo como una construcción cultural, que se materializa y elabora sobre el soporte dinámico de la vida orgánica y se visualiza a través de diversas manifestaciones corporales, como son la mirada, la escucha, el contacto, la gestualidad expresiva, el rostro, la voz, las praxias, la actitud postural, los sabores, la conciencia de dolor y de placer, etc. De esta manera, el cuerpo es en sus manifestaciones” (p. 1). Desde la dimensión social y colectiva que implican estos aspectos: “El cuidado del cuerpo propio y ajeno se encarna, también, en la posibilidad de construir con otros un modo de estar en el mundo que no se obture con las experiencias adultas, con sus temores o representaciones, pero que, paradójicamente, no se puede llevar a cabo sin su mediación, de allí la necesidad de un trabajo sostenido con los propios adultos” (DGCyE, 2008, p. 54).
+La propuesta, en el marco de la ESI, es 
+acompañar los aprendizajes de las niñas y los niños considerando la exploración y curiosidad como dimensiones vitales presentes en la niñez que no ocurren necesariamente en soledad. En esa dirección, la intimidad no debiera pensarse exclusivamente como sinónimo de individualidad, sino además ligada a la práctica de consentimiento entre pares, en especial para evitar interpretar de manera errónea sus interacciones como situaciones de avasallamiento. El abordaje de este contenido, por su parte, supone promover un comportamiento respetuoso no solamente entre niñas y niños, sino además en el vínculo que las y los docentes establecen con ellas y ellos. Como también, entre las y los integrantes del equipo institucional.
+En este punto se busca contribuir también con la 
+construcción de una mirada problematizadora sobre las representaciones sociales que se hacen de los cuerpos en relación con ciertos cánones de “normalidad”  y estereotipos de belleza corporales 
+de niñas y niños, mujeres y varones y las desigualdades que generan. Existen normas 
+(...) la intimidad no debiera 
+pensarse exclusivamente como 
+sinónimo de individualidad, sino 
+además ligada a la práctica de 
+consentimiento entre pares, en 
+especial para evitar interpretar de manera errónea sus 
+interacciones como situaciones 
+de avasallamiento. El abordaje de este contenido, por su 
+parte, supone promover un 
+comportamiento respetuoso no 
+solamente entre niñas y niños, 
+sino además en el vínculo que las y los docentes establecen 
+con ellas y ellos. Como también, 
+entre las y los integrantes del 
+equipo institucional.
+41
+Marco político-pedagógico Diseño Curricular para la educación inicialsociales que otorgan privilegios de acuerdo con las características propias de un cuerpo hegemónico 
+(blanco, occidental, heterosexual, cisgénero, delgado, estilizado, sin discapacidad). Esto conlleva a sostener una mirada desde la diversidad corporal , que supondría dar cuenta de que todos los cuerpos 
+-en definitiva, todas las personas- son diferentes entre sí y que cada sociedad construye normas que los clasifican jerárquicamente. Esto significa que hay algunos cuerpos que son más visibles que otros en las representaciones sociales hegemónicas.
+Por su parte, en relación con los modos de 
+nombrar el cuerpo y las diferentes nominaciones de la genitalidad, se trata de ampliar los repertorios lingüísticos de las niñas y los niños, respetando las nominaciones familiares y sin suponer un único modo correcto de nombrar. Este es un aspecto central, puesto que las formas de designar dan cuenta de cómo las personas se autoperciben, de cómo se relacionan con su propio cuerpo y con el de las y los demás, y también de los vínculos que establecen, de su historia, de las prácticas culturales que encarnan, de la situación en la que están, etc. De manera que estas dimensiones constituyen tematizaciones significativas en el abordaje de los contenidos en las salas, el jardín y en el vínculo con los grupos familiares. Se vuelve necesario, entonces, evitar reproducir y anteponer miradas pudorosas o avergonzantes respecto del cuerpo para en todo caso preguntarse acerca de los usos sociales, los distintos contextos comunicativos y el lenguaje utilizado.Las interacciones en el jardín brindan oportunidades para enseñar prácticas de autocuidado y también maneras de cuidar a otras personas.
+
+42
+Marco político-pedagógico Diseño Curricular para la educación inicial1.4. Educación Ambiental Integral: un derecho de la 
+ciudadanía hacia un ambiente sano, digno y diverso
+A fin de garantizar la educación ambiental integral como derecho de niñas y niños en todo el territorio 
+bonaerense, y en el marco de la Ley N° 27.621 para la implementación de la educación ambiental integral en la República Argentina y la Estrategia Nacional de Educación Ambiental Integral (2022), se brindan lineamientos que permiten pensar un abordaje particular para el Nivel Inicial. El propósito es acompañar y facilitar el ejercicio docente en la compleja tarea de educar para el cuidado y la protección del ambiente como parte de la construcción de ciudadanías democráticas en un marco de derechos (EAI, 2022), y reconociendo que niñas y niños necesitan vivir en un ambiente sano, digno y diverso.
+La ley viene a formalizar una mirada particular de la educación ambiental como parte de un proceso 
+permanente, integral y transversal. En este sentido, su abordaje atraviesa a toda la currícula y se incorpora como perspectiva institucional y de enseñanza. Para ello, se brindan lineamientos de trabajo que permiten “entretejer” el tema en la particularidad de cada jardín, cada distrito y cada región.
+La educación ambiental aborda un objeto de estudio amplio, complejo y dinámico. En este sentido, pensamos el ambiente  
+como “Un concepto dinámico cuyos elementos básicos son una población humana, un entorno geográfico, con elementos naturales y una infinita gama de interacciones entre ambos elementos. Para completar el concepto hay que considerar, además, un espacio y tiempo determinados, en los cuales se manifiestan los efectos de estas interacciones” (Trelléz Solís, 2015, p. 187).
+La ley asume una mirada sociohistórica del ambiente entendiéndolo como un objeto en construcción. Las personas lo transformamos y construimos a la vez que somos construidos y transformados por él. Se trata de pensar un campo de relaciones sociales, culturales y en la naturaleza, que permitan la perdurabilidad de la especie humana bajo los siguientes principios: equidad para impulsar la igualdad, el respeto, la inclusión, la justicia, como constitutivos de las relaciones sociales y con la naturaleza, el patrimonio cultural y el reconocimiento de la diversidad cultural y los problemas ambientales como procesos socio históricos.
+Para ello, resulta necesario comprender que, como dice Gurevich (2011), la degradación ambiental es 
+una degradación de la vida social. O en términos de Leff (2012) que estamos transitando una crisis ambiental global de carácter civilizatorio que demanda repensar los modos de habitar el mundo y vincularnos con la naturaleza. Entonces, toma fuerza la cuestión de la ciudadanía para el abordaje de la educación ambiental integral porque refiere a cómo construimos una sociedad sustentable, hacia un nuevo horizonte cultural, de una perspectiva vital compartida, se trata de la vida nuestra y de todos los seres vivos del planeta, o como dice Chiqui González (2022), una sociedad ecológica.
+En este camino, los temas ambientales se encuentran en tensión constante en el territorio, con 
+conflictos que exceden muchas veces los campos de acción, propuesta y resolución de una institución educativa. Sin embargo, es posible abordar los conflictos ambientales desde un enfoque crítico y situado que permita problematizar e identificar las causas estructurales de los temas a tratar y desde allí profundizar en aspectos puntuales de la misma, con las responsabilidades que competen a cada actor en el proceso que se inicia.
+En ese marco, una primera aproximación a la educación ambiental integral es desde la ciudadanía : 
+¿cómo construimos la educación ambiental integral y desde dónde? La participación activa es lo que 
+
+43
+Marco político-pedagógico Diseño Curricular para la educación inicialva a permitir la vida actual y futura de la humanidad. Se trata entonces de poner en el orden de la 
+pregunta ¿cómo construimos un saber ambiental común, social y ciudadano que dé cuenta de relaciones respetuosas con la naturaleza y los bienes comunes? (Vercelli y Thomas, 2008).
+Si hablamos de construcción de ciudadanía hablamos 
+de participación activa, propiciando la escucha atenta de la voz de las niñas y los niños que asisten a nuestros jardines con el propósito de promover la formación de nuevas ciudadanías democráticas, críticas, participativas y comprometidas con el cuidado y la protección del ambiente (EAI, 2022). Es desde allí donde damos cuenta de un diálogo compartido hacia un “nosotras y nosotros” colectivo en un “saber ambiental común, social y ciudadano. Un proyecto compartido cuya construcción implica establecer acuerdos, resignar posiciones, escuchar y ser escuchado (…) dar cabida a la idea de cambio: reconocer una naturaleza transformada (…) transformación necesaria para dar respuesta a las necesidades de los grupos humanos” (Kaufmann y Serafini, 2014, p. 4).
+Pensar la construcción de ciudadanía es también pensar en la acción y en cómo en ese accionar 
+garantizamos un derecho que expresa la ley: vivir en un ambiente sano, digno y diverso. Desde este 
+punto de vista, la cuestión de la ciudadanía hace foco en la educación ambiental integral para construir un saber ambiental capaz de ir dando respuestas a: ¿Qué es un ambiente sano, digno y diverso para ese nosotras y nosotros colectivo en cada uno de los contextos y las comunidades?
+Una de las formas de abordaje de la educación ambiental en la educación inicial es desde el paisaje
+6. Porque el paisaje es cultura, necesita 
+de una mirada, de interrelaciones entre el medio biofísico y el ser humano que lo define (Benassi, 2015). En la construcción del paisaje se conjugan las relaciones en la naturaleza, las relaciones productivas, las desigualdades, las miradas estéticas, históricas y simbólicas de los territorios.
+La educación ambiental integral habilita y 
+demanda un trabajo por lo menos en tres escalas: la comunitaria, la institucional y finalmente la de cada sala. Todas dialogan entre sí, se complementan y por supuesto una sin la otra carece de sentido.
+La escala comunitaria  sitúa a la educación ambiental integral en la acción barrial, local, en relación 
+con las familias y el entorno donde se sitúa la institución escolar. Esta escala permite pensar la 
+6 Ver: Secretaría Cursos Virtuales ABC. 21/04/2021. Paisaje y Ciudadanía. La vegetación como derecho de las infancias. 
+Luciano Roussy y Diana Paolini. Disponible en [Video YouTube]: https://www.youtube.com/watch?v=E4tln1s527YSi hablamos de construcción 
+de ciudadanía hablamos 
+de participación activa, 
+propiciando la escucha atenta 
+de la voz de las niñas y los niños 
+que asisten a nuestros jardines con el propósito de promover 
+la formación de nuevas 
+ciudadanías democráticas, 
+críticas, participativas y 
+comprometidas con el cuidado y la protección del ambiente.
+Propuestas didácticas en el marco de la educación 
+ambiental integral en proyectos de huertas-jardín y mariposarios.
+
+44
+Marco político-pedagógico Diseño Curricular para la educación inicialinstitución como un actor social del territorio que articula y entra en diálogo con otras instituciones, 
+organizaciones sociales y comunitarias, sociedades de fomento, clubes de barrio, cooperativas, entre otras, buscando construir un compromiso compartido que dé cuenta de una experiencia o camino común. 
+Para ello, la educación ambiental tiene que situarse en temáticas reales y concretas de manera tal de 
+fortalecer el entramado social y tener efectos que den cuenta de la mejora del hábitat, que permita a niñas, niños y familias formar parte de un proceso de construcción ciudadana capaz de tener consecuencias en sus territorios y en su vida cotidiana. Un proceso donde los municipios y otras instancias de gobierno asuman las responsabilidades que les competen, donde las personas adultas den cuenta de su parte y se permita participar a niñas y niños con propuestas cuidadas y acompañadas responsablemente. El área de Formación personal y social tiene mucho que aportar para abordar propuestas pedagógicas que den cuenta de estas dimensiones.
+El abordaje a partir de proyectos regionales y distritales, proyectos institucionales anuales y/o 
+plurianuales son estrategias que pueden dar cuenta de lo anterior, buscando los puntos en común y las particularidades de cada jardín.
+En la provincia de Buenos Aires encontramos territorios con paisajes extraordinarios: mar y playas, sierras, islas con muchísima vegetación, reservas urbanas, parques públicos excepcionales, plazas de gran valor, alineaciones de árboles en las veredas de los barrios, clubes sociales con parques increíbles, reservas naturales. Pero también hallamos grandes territorios caracterizados por paisajes cotidianos de despojo, de escasez, de degradación, arroyos y lagunas contaminadas, cavas abandonadas, ausencia de plazas y parques de calidad, entre otras.
+Ante esta realidad, es necesario iniciar acciones desde la educación ambiental integral, que permitan a niñas y niños a vivir y experimentar otro paisaje dentro del jardín y del barrio, que posibiliten disfrutar de experiencias de naturaleza pública en su más amplia concepción. En este sentido, algunos ejemplos a tener en cuenta son el desarrollo de proyectos escolares vinculados con la mejora de espacios públicos cercanos a la institución para convertirlos en “espacios verdes y de recreación”, donde sean las niñas y los niños quienes definan qué sentidos, elementos y seres vivos les interesaría incluir, qué juegos, etc. Donde hay escasez o degradación de espacios verdes es necesario brindar la posibilidad de su instalación para hacer posible que las infancias experimenten otro paisaje. Y que las familias, el barrio o el paraje puedan referenciar un lugar público de calidad que aporte a la construcción de una propuesta de mejora comunitaria, donde los elementos naturales sean centrales y también se ofrezca la posibilidad de interactuar con bienes culturales como textos literarios, música, teatro, entre otros. Las áreas de Educación artística podrán desarrollar numerosas propuestas en este sentido.
+En síntesis, en la escala comunitaria el paisaje como una dimensión del ambiente puede ser un aliado 
+complementario desde una perspectiva que incorpora como centro a la cultura. Esto hace posible profundizar la mirada sobre el entorno.
+De manera complementaria, en la escala institucional  hacemos referencia a un jardín que es coherente 
+en la construcción de un paisaje en sus patios de juegos y áreas exteriores, diferente al vivido de 
+manera cotidiana por nuestras infancias. Patios de juegos y áreas verdes que ofrecen algo más a lo que se vive día a día. Una institución que plantea también un uso responsable de bienes y servicios como agua, electricidad y gas; una construcción lo más sustentable posible; material didáctico, 
+
+45
+Marco político-pedagógico Diseño Curricular para la educación inicialjuegos, juguetes y mobiliarios que se cuidan y/o se reparan si fuera necesario y que en su mayor parte 
+se integran por materiales poco contaminantes: maderas, metales, cartones y poco plástico. También poder abordar el tema de los residuos en el jardín y su manejo. Pensar en una institución que practique y promueva el cuidado ambiental en términos de proyecto institucional y social.
+En esta escala, pensar los patios de juegos  y 
+las áreas exteriores  de los jardines desde la 
+perspectiva ambiental habla también de la mirada que la institución tiene en relación con las niñas y los niños en la naturaleza. Los patios de juegos como ambientes provocadores (DPEI, 2021)
+7 y 
+de la enseñanza que alberguen diversidad de experiencias y posibilidades. Pensar los patios de juegos como espacios verdes, patios verdes, parques que permitan el juego en sus múltiples formas, pero también como “lugares” donde las propuestas pedagógicas trasciendan la sala. Y para ello tenemos que construirlos y nombrarlos enfatizando una semántica del espacio que permita desarrollar actividades sociales y pedagógicas. A modo de ejemplo, proponemos que exista un lugar para la literatura, con vegetación abundante que contenga, que cree un adentro y un afuera, que proponga otra sonoridad con el movimiento de las hojas y el sonido de los insectos, un espacio sombreado y confortable con mayor humedad relativa y penumbra donde podamos leer un cuento, crearlo o comentarlo.
+De igual forma se invita a pensar los lugares de juego de manera diversa: areneros, sectores con troncos puestos en diferentes posiciones como lugar de encuentro y juego, elementos sonoros en las paredes para explorar el sonido, construcciones para usar como refugios hechos en madera o mimbre, redes de yute, entre otros. Los patios como espacios para el disfrute, pero también para la enseñanza y el aprendizaje. Pensar en huertas-jardín circulares o espiraladas y mariposarios, lugares con comederos y bebederos para aves y hasta un gallinero en un jardín de infantes rural. Allí donde es posible cultivar árboles y formar pequeños bosques: ¿Cómo cultivamos un árbol? ¿Cómo construimos un bosque? ¿Cómo cuidamos a otro ser vivo durante todo el año? ¿Qué redes construimos para poder cuidar de los seres vivos durante los recesos? ¿Qué enlaces puede tener con el juego, la literatura y la música? ¿Qué sucede con el tiempo y el cultivo relacionado a las infancias?
+Donde se tiene un pequeño patio solamente, poder pensar en jardines de las abuelas y macetarios en 
+recipientes de diversidad de materiales (cemento, barro, cerámica, reciclados, etc.), de tamaños, de especies: colgantes, apoyantes, epifitas, suculentas, tropicales, de pleno sol y de sombra, de floraciones diversas, de gajos y de semillas, de aromas múltiples (Roussy, 2019). Rescatar el saber ambiental de cultivo intergeneracional de abuelas y abuelos, la cultura del gajo y las memorias populares. Patios “verdes” con superficies de césped, lajas o ladrillos, chips de madera, gravas, pérgolas, en un diseño que invite a la creación y a la interacción con esos componentes, ofreciendo a niñas y niños un 
+7 Dirección General de Cultura y Educación – Dirección Provincial de Educación Inicial. (2021). El ambiente provocador, 
+clave para la alfabetización cultural. Materiales didácticos y lugar en la enseñanza. Disponible en: https://abc.gob.ar/
+secretarias/sites/default/files/2022-03/El%20ambiente%20provocador.pdfDiversas maneras de experimentar el contacto con la tierra.
+
+46
+Marco político-pedagógico Diseño Curricular para la educación inicialcontexto potente para el juego, la enseñanza y el aprendizaje. Jardines de colibríes, colores y flores 
+que cultiven la belleza y la ternura por enseñar y aprender, para observar y cuidar entre todas y todos, un espacio público que sea un modo de estar y habitar en un jardín de infantes y en toda la comunidad.  
+Por último, la dimensión institucional y de la enseñanza en la sala y las áreas comunes del jardín se aborda de manera transversal en el documento, haciendo pie en el capítulo de ambiente social y natural. Es necesario planificar salidas de indagación al entorno para profundizar en su conocimiento y construir un saber ambiental común, social y ciudadano a partir de los conocimientos y las experiencias previas de niñas y niños. Es importante dar lugar a diálogos intergeneracionales para rescatar saberes populares y comunitarios, de los pueblos y las comunidades indígenas, entre otros. Tan sólo por citar un ejemplo, un jardín de islas vive en un ecosistema único donde conviven especies nativas y cosmopolitas, espontáneas y cultivadas; allí hay un conocimiento que portan las familias para compartir y construir un glosario comunitario que hay que poner a disposición, de manera tal de ampliar y enriquecer ese repertorio. Donde los entornos ofrecen la posibilidad de experiencias de naturaleza, por ejemplo, en el mar, la sierra o los bosques, las niñas y los niños tienen derecho a conocer esto en el disfrute con sus pares, maestras y maestros. Pero también la ciudad aparece como un paisaje a conocer, donde dimensiones poco vividas por las infancias permiten abrir nuevos horizontes.
+Pensar en la educación ambiental integral es acercarse a construir un conocimiento capaz de 
+transformar el territorio en un ambiente más sano y vivible para las infancias. Donde la belleza y el descubrimiento en la naturaleza interpelan diariamente la tarea de enseñar.
+Pensar en la educación 
+ambiental integral es 
+acercarse a construir un 
+conocimiento capaz de 
+transformar el territorio 
+en un ambiente más 
+sano y vivible para las 
+infancias. Donde la belleza y el descubrimiento en 
+la naturaleza interpelan 
+diariamente la tarea de enseñar.
+47
+Marco político-pedagógico Diseño Curricular para la educación inicial1.5. La inclusión educativa: una mirada compartida y un 
+horizonte común
+Nuestro sistema educativo bonaerense es vasto y heterogéneo, construido con firmeza y con el 
+ejercicio de derechos como premisa central. Las múltiples diferencias que lo habitan han ido ganando un lugar, disputando sentidos y ampliando derechos, desafiando la homogeneización y la uniformidad para constituir la experiencia de estar juntos y aprender. Estos procesos no se desarrollaron sin conflicto, ni por fuera del campo de tensiones de las definiciones de la política educativa que han generado procesos de inclusión o, por el contrario, políticas de exclusión al interior del mismo sistema.
+El reconocimiento y el derecho político a las diferencias suponen, en el sistema educativo, que la 
+diversidad intrínseca a todo grupo social no debe traducirse en vínculos de subalternidad o que reduzcan la complejidad de dicha relación. Entender las diferencias desde la “aceptación” o la “tolerancia” supone una relación asimétrica que no tiene en cuenta la heterogeneidad, sino que por el contrario deja “ingresar”, hace lugar a quien considera diferente. En este sentido, la ideología de la normalidad y el capacitismo no reconocen ni celebran las diferencias que enriquecen y ensanchan los vínculos. A las diferencias no se les da la bienvenida, sino que simplemente se las acepta y respeta.
+Ese reconocimiento deviene político cuando generamos las condiciones educativas para que todas 
+y todos sean sujetos de su tiempo, con decisión y autonomía de pensamiento, entendiendo que la discapacidad es, entre otras cosas, una categoría social identitaria y política.
+Estas condiciones justas para cada cual emancipan y hacen parte, sin tergiversar la diversidad que 
+constituimos todas las personas al establecer las categorías “iguales” y “diferentes”. La inclusión puede ser pensada, entonces, como derecho de participación tanto en escuelas de los niveles como en las escuelas de las modalidades y se expresa en diferentes trayectorias escolares.
+Es necesario retomar dos conceptos que aparecen como indisolubles en la relación pedagógica entre 
+el nivel y las modalidades: las categorías de inclusión y de discapacidad. La inclusión  como política 
+de Estado en el sistema educativo requiere reponer la historia del sistema y su mandato fundante en torno a la escolarización masiva, evitando desde siempre que la exclusión opere como mecanismo de desigualdad. Hoy más que nunca será necesario considerar las políticas llamadas de inclusión como una responsabilidad que no es excluyente de la modalidad de Educación Especial, ni exclusiva de trayectorias educativas de niñas y niños con discapacidad que transcurren en el nivel. Será entonces necesario reconsiderar el significante “inclusión” como el derecho de participación para todas y todos desde la escuela en lo público, en los saberes culturales, en los derechos y responsabilidades de ciudadanía, en la construcción de conocimiento.
+Se considera a la discapacidad  como una categoría política relacional que denuncia todo intento de 
+normalización y es interseccional de desigualdades de género, de acceso a la salud, de sectores 
+sociales y económicos, etc. Además, no prescinde del nombre, la historia, la edad, la autopercepción de cada sujeto. Para algunos grupos de personas con discapacidad, su situación se resignifica en prácticas culturales grupales y se expresa como orgullo hasta en un modo de nombrarse. En otros casos, es una etiqueta que presagia destinos. La discapacidad no es una categoría uniforme ni que defina con exclusividad quién es cada cual, ni mucho menos determina sus posibilidades. Pero siempre es una responsabilidad que la educación debe asumir como garantía de derechos. 
+48
+Marco político-pedagógico Diseño Curricular para la educación inicialEn este sentido, debemos desmontar dos posiciones asignadas a la Educación Especial, a quienes 
+enseñan y aprenden en ella. Por un lado, la romantización de la tarea y por otro la especialización de la misma. Estas posiciones incluyen por supuesto una concepción de sujeto que aprende, de quienes enseñan y de los saberes culturales que la escuela otorga.
+La idealización que define a las personas con discapacidad 
+con adjetivaciones cargadas de emotividad y afectividad, despoja a dichos sujetos de su carácter político y subestima su capacidad de decisión en un mundo que las y los incluye. Mecanismos como la sobrevaloración, la infantilización y la caridad se traducen en prácticas educativas que de alguna manera segregan y no permiten desplegar a partir de la enseñanza posiciones sociales de igualdad y horizontalidad para quienes habitan las escuelas, que con sus diferencias y no a pesar de ellas, ocupan un lugar relevante en la sociedad. La permisividad, la adjudicación de conductas esperables por definiciones de orden biológico/médico no contribuyen a reponer la potencialidad de la práctica social y educativa que interrumpe, con decisiones pedagógicas, la aparente e inamovible relación entre origen y destino.
+El campo problemático de la discapacidad es relacional y no individual, por lo tanto esto puede traducirse 
+en prácticas pedagógicas que intenten alterar el dispositivo escolar más que pretender cambiar a los sujetos para que se “adapten” a él. Este posicionamiento también interpela a la patologización desde edades tempranas y a las prácticas educativas normalizadoras y capacitistas.
+Un camino entre el Nivel Inicial y la Educación Especial
+La modalidad de Educación Especial asume actualmente como posicionamiento político-pedagógico la centralidad de la enseñanza, la igualdad como punto de partida, el derecho político a las diferencias y la inclusión educativa como política de Estado. Se constituye hoy más que nunca en una modalidad enseñante protagónica en el sistema educativo, que trabaja transversalmente junto a todos los niveles y las modalidades. Como modalidad no se considera subsidiaria de los niveles, sino que aspira y propone un trabajo común y compartido.
+El camino compartido y corresponsable entre la Educación Especial y el Nivel Inicial se inicia, en ocasiones, desde el primer ciclo del Nivel Inicial, donde los CEATS y los jardines maternales trabajan juntos para favorecer las trayectorias de niñas y niños. Debemos reconocer a las instituciones de Atención Temprana del Desarrollo Infantil como las que abordan dicho desarrollo desde una perspectiva pedagógica y desde la propia especificidad de la modalidad de Educación Especial, lo que le otorga una impronta propia, en clara vinculación con el nivel, y en función de generar mejores condiciones para las trayectorias vitales y educativas.El campo problemático 
+de la discapacidad es 
+relacional y no individual, 
+por lo tanto esto puede 
+traducirse en prácticas 
+pedagógicas que intenten alterar el dispositivo 
+escolar más que pretender 
+cambiar a los sujetos para 
+que se “adapten” a él.
+Propuestas didácticas ofrecidas en un marco 
+de igualdad.
+
+49
+Marco político-pedagógico Diseño Curricular para la educación inicialEn este sentido, debemos desmontar dos posiciones asignadas a la Educación Especial, a quienes 
+enseñan y aprenden en ella. Por un lado, la romantización de la tarea y por otro la especialización de la misma. Estas posiciones incluyen por supuesto una concepción de sujeto que aprende, de quienes enseñan y de los saberes culturales que la escuela otorga.
+La idealización que define a las personas con discapacidad 
+con adjetivaciones cargadas de emotividad y afectividad, despoja a dichos sujetos de su carácter político y subestima su capacidad de decisión en un mundo que las y los incluye. Mecanismos como la sobrevaloración, la infantilización y la caridad se traducen en prácticas educativas que de alguna manera segregan y no permiten desplegar a partir de la enseñanza posiciones sociales de igualdad y horizontalidad para quienes habitan las escuelas, que con sus diferencias y no a pesar de ellas, ocupan un lugar relevante en la sociedad. La permisividad, la adjudicación de conductas esperables por definiciones de orden biológico/médico no contribuyen a reponer la potencialidad de la práctica social y educativa que interrumpe, con decisiones pedagógicas, la aparente e inamovible relación entre origen y destino.
+El campo problemático de la discapacidad es relacional y no individual, por lo tanto esto puede traducirse 
+en prácticas pedagógicas que intenten alterar el dispositivo escolar más que pretender cambiar a los sujetos para que se “adapten” a él. Este posicionamiento también interpela a la patologización desde edades tempranas y a las prácticas educativas normalizadoras y capacitistas.
+Un camino entre el Nivel Inicial y la Educación Especial
+La modalidad de Educación Especial asume actualmente como posicionamiento político-pedagógico la centralidad de la enseñanza, la igualdad como punto de partida, el derecho político a las diferencias y la inclusión educativa como política de Estado. Se constituye hoy más que nunca en una modalidad enseñante protagónica en el sistema educativo, que trabaja transversalmente junto a todos los niveles y las modalidades. Como modalidad no se considera subsidiaria de los niveles, sino que aspira y propone un trabajo común y compartido.
+El camino compartido y corresponsable entre la Educación Especial y el Nivel Inicial se inicia, en ocasiones, desde el primer ciclo del Nivel Inicial, donde los CEATS y los jardines maternales trabajan juntos para favorecer las trayectorias de niñas y niños. Debemos reconocer a las instituciones de Atención Temprana del Desarrollo Infantil como las que abordan dicho desarrollo desde una perspectiva pedagógica y desde la propia especificidad de la modalidad de Educación Especial, lo que le otorga una impronta propia, en clara vinculación con el nivel, y en función de generar mejores condiciones para las trayectorias vitales y educativas.El campo problemático 
+de la discapacidad es 
+relacional y no individual, 
+por lo tanto esto puede 
+traducirse en prácticas 
+pedagógicas que intenten alterar el dispositivo 
+escolar más que pretender 
+cambiar a los sujetos para 
+que se “adapten” a él.
+Propuestas didácticas ofrecidas en un marco 
+de igualdad.
+Ya el segundo ciclo del Nivel Inicial, se incluyen actualmente miles de niñas y niños que realizan su 
+trayectoria en los jardines junto con la modalidad de Educación Especial. Ese es nuestro horizonte y a la vez nuestro camino. Enseñamos juntos y trabajamos a la par.
+En esta tarea compartida la modalidad no realiza tareas de apoyo a la enseñanza, sino que centralmente 
+conduce procesos pedagógicos en equipos de trabajo, que en el caso de la educación inicial se realiza en parejas pedagógicas junto a maestras y maestros del nivel. Es así que quienes son parte de las denominadas propuestas de inclusión son estudiantes de ambas escuelas, con dos maestras o maestros, dos equipos directivos, dos equipos de supervisión y dos equipos técnicos o de orientación (en el caso que este último sea parte del nivel).
+La transversalidad supone causas comunes y decisiones compartidas. No es una mera declamación 
+ni un mandato normativo, carente de materialidad. Incluye desde las previsiones para la enseñanza, la distribución de saberes y la evaluación tomadas en equipo y evitando las fragmentaciones que supongan una o un docente enseñante (el del nivel) y otra asesora u otro asesor y especialista (la o el de la modalidad). La tarea es compartida, con saberes propios que confluyen en un mismo proyecto.
+Por otro lado, el lugar de “especialista” que se ha asignado a la tarea de la Educación Especial en el 
+sistema educativo, supone que quienes despliegan su labor con personas con discapacidad poseen un saber técnico específico tal, que no es accesible al campo de quienes enseñan lo “ común”.
+Este saber, entendido y producido como críptico e indiscutible carga con dos dificultades intrínsecas: por un lado, no permite horizontalizar saberes propios y necesarios para ponerlos en juego en la enseñanza de lo que todas y todos deben aprender; y por otro, construye dispositivos educativos que solo responden a esa especificidad y supone que las y los estudiantes con discapacidad sólo pueden aprender con ese despliegue técnico y con dichos profesionales.
+Estos posicionamientos se traducen en prácticas instaladas e instituidas que afectan la dinámica 
+interinstitucional en detrimento de la enseñanza compartida y delegan ese saber y su supuesto de especialización a las y los docentes de la modalidad, fragmentando el tiempo y espacio escolar o tomando decisiones pedagógicas que no potencian, sino que obstaculizan la tarea. Tarea de enseñanza que emancipa, es democrática y enseña todo a todas y a todos, y en la cual la confluencia de saberes, formaciones y desarrollos profesionales supone campos en común y, por supuesto, define especificidades.
+La tarea de enseñanza: una responsabilidad colectiva
+Por lo enunciado anteriormente decimos que las prácticas de intervención de las maestras y los maestros de la modalidad de Educación Especial en el Nivel Inicial son prácticas de enseñanza, y más específicamente de co-enseñanza. Esto implica una responsabilidad compartida. Responsabilidad que 
+involucra a las instituciones que educan a niñas y niños que transitan en el nivel en los denominados proyectos de inclusión. Por eso decimos que el trabajo es interinstitucional, entre niveles, entre equipos docentes y equipos directivos, es co-responsable.
+La tarea de la maestra y el maestro de Educación Especial en los niveles es educativa, lo cual conlleva 
+intercambios, planificaciones, enseñanza y evaluaciones diseñadas conjuntamente. Quienes se desempeñan cotidianamente desarrollando las propuestas de enseñanza en conjunto entre la modalidad y el Nivel Inicial, generan encuentros pedagógicos con la o el docente del nivel y con la institución. Elaboran planificaciones conjuntas que permitan a las niñas y los niños con discapacidad el acceso a los contenidos considerando siempre la necesidad de que sean favorecedoras también para el grupo de pertenencia, y que produzcan grupalidades. Las maestras y los maestros realizan 
+50
+Marco político-pedagógico Diseño Curricular para la educación inicialmediaciones, propuestas de enseñanza y de evaluación de acuerdo a los contenidos seleccionados y 
+aun cuando se necesite accesibilidad a esos contenidos, contemplan una definición de construcción de aprendizajes en interacción con otras y otros.
+Las  intervenciones  docentes  en el nivel en muchas 
+ocasiones orientan a producir movimientos, propuestas y escenarios institucionales que contribuyen a mejores aprendizajes y nuevas experiencias vinculares para todo el grupo clase y para toda la comunidad educativa.
+Se necesita asegurar lo común -lo público, lo que 
+pertenece a todas y todos- y alojar diferentes formas de transitar la escuela y construir conocimiento mediante la creación de condiciones que no invisibilizan las diferencias ni que tampoco las segregan.
+En relación con los saberes culturales que la escuela otorga como garantía de derecho, las diferencias 
+ponen en jaque algunas nociones que se traducen en decisiones de enseñanza para las propuestas educativas de las que son parte niñas y niños con discapacidad. Una de ellas es la supuesta simplificación que requiere la tarea. Esta definición, no necesariamente comprobable, corre el riesgo de operar como un condicionante de la enseñanza. Es decir, que lo que socialmente es un prejuicio o una estigmatización (las personas con discapacidad portan un déficit), se traduce en prácticas educativas que recortan intencionalmente contenidos o los simplifican, en vez de complejizarlos para nutrir la propuesta del grupo. A partir de esta idea de complejización  (que supone otros posibles 
+modos de apropiarse de la realidad y operar frente a ella, y no necesariamente modos más simples o básicos) creemos tener más posibilidades de expandir la propuesta grupal y propiciar mejores aprendizajes colectivos.
+La diversidad lingüística y cultural en nuestra provincia también incluye la Lengua de Señas Argentina 
+(LSA) -lengua de la comunidad Sorda argentina, el español como lengua segunda para hablantes de otra lengua primera (como en el caso de niñas hipoacúsicas o sordas y niños hipoacúsicos o sordos)
+8, 
+el código braille (código de transcripción del español para la lectura y la escritura para niñas ciegas y niños ciegos).
+En esta etapa educativa, la Lengua de Señas Argentina (LSA), el español como lengua segunda, el 
+código braille y los sistemas personalizados, generalmente, se encuentran en construcción en los entornos familiares de cada niña o cada niño y mayormente llegarán a ellos desde la escuela. Se desarrollarán en las interacciones en el jardín y a partir de los contenidos de las unidades didácticas, las secuencias, los proyectos, las actividades.
+En primer lugar, esto supone distribuir un repertorio de comunicación para el conjunto de las niñas y los 
+niños y docentes para que puedan interactuar en actividades espontáneas. Además, claramente incide en la planificación y el desarrollo de la enseñanza para que todas y todos sean incluidas e incluidos en las situaciones didácticas. Todo ello compromete el trabajo corresponsable y co-enseñante entre docentes del nivel y de la modalidad de Educación Especial, ya que involucra valoraciones funcionales 
+8 Aunque las niñas y los niños no sean usuarias y usuarios de LSA, se puede considerar que el español es para ellas y 
+ellos una lengua segunda por el modo en que lo adquieren y por las intervenciones didácticas que precisan.Se necesita asegurar lo común 
+-lo público, lo que pertenece a 
+todas y todos- y alojar diferentes 
+formas de transitar la escuela y 
+construir conocimiento mediante 
+la creación de condiciones que no invisibilizan las diferencias ni que 
+tampoco las segregan.
+51
+Marco político-pedagógico Diseño Curricular para la educación inicialde la comunicación9 y luego construcciones 
+específicas, la socialización en LSA y en español, 
+variaciones didácticas cuando este sea una lengua segunda y la alfabetización inicial mediada por el braille.
+Cada lengua/código/sistema personalizado 
+necesita formar parte del ambiente alfabetizador, de las prácticas sociales de lectura, escritura y oralidad, de aquellas en torno a la literatura y en las del Ambiente natural y social; de los materiales ofrecidos, las bibliotecas, las reflexiones sobre el lenguaje y la evaluación. Asimismo, en todas las áreas de enseñanza del Nivel Inicial y no solo en Prácticas del lenguaje.
+Se planteó al comienzo de este apartado que las diferencias propias de todo entramado social 
+conmueven necesariamente, en el caso del campo educativo, la pretendida uniformidad y homogeneidad de las organizaciones escolares. Las definiciones político pedagógicas que pudimos construir como colectivo de educadoras y educadores son nuestro camino. Las que tenemos por delante y que se construyen entre escuelas, nuestro horizonte.
+9 La “valoración funcional de la comunicación” se refiere al proceso descriptivo de los niveles y las modalidades 
+comunicativas de una niña o un niño desde una perspectiva integral, es decir en relación con el contexto y las actividades. 
+A partir de ella, es posible establecer recursos que incrementen sus estrategias comunicativas, el mundo de significados, los propósitos de la enseñanza, sus características y planificar intervenciones.Una escuela que al reconocer las diferencias, 
+garantice que lo común acontezca.
+
